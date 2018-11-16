@@ -1,0 +1,1 @@
+**[Invite Sprinto](https://discordapp.com/oauth2/authorize?client_id=421646775749967872&scope=bot&permissions=0) ⸻ [Join Support Server](https://discord.gg/K4zXrzq) ⸻ [discordbots.org](https://discordbots.org/bot/421646775749967872)**
