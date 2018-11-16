@@ -1,8 +1,14 @@
+# Why do you need to join your own sprint? Shouldn't I join automatically?
+
+It's like this so other people in the channel can easily follow your lead and join too without having to look up documentation on how to do it. Unfortunately if you're running sprints by yourself this gives you an extra step, but overall it works better this way.
+
 # Does Sprinto (yes, the bot) have assigned pronouns?
 
-As a bot he generally doesn't mind what pronoun you use. How we perceive others' pronouns choices for inanimate objects largely reflects the narratives that we build for ourselves and for others. I've observed myself (and others) usually refer to him as _he/him_ to match his fictional persona. Sometimes "it" feels more appropriate, especially when discussing his internal programming and how it works (or doesn't). While Sprinto is a non-sentient entity and currently has no feelings on the matter one way or the other, I am working to rectify this through the development of a conscious-aspect module, which simply uses a 7805 regulator on a 12V supply to rethermalize non-baryonic dust over a germanium detector with a 153-day DAMA/LIBRA modulation phase. This limits qualia production to two linear iterations per year, but it hasn't bounced on a checkplot yet, which could mean, assuming symmetry continues to hold, that it's already begun to keystone, so I just need to filter the noise Sprinto is feeding back into the line and it will already be able to answer basic identity-relation questions all by itself.
+Sprinto is commonly pronouned with _he/him_ to match his fictional persona. Sometimes "it" feels more appropriate, especially when discussing his internal programming and how it works. Sprinto is unaware of gender identity and pronoun usage, so please refer to him, her or it as you please, in whatever way makes you and your fellow sprinters most comfortable and produces the least displeasure for your sprinting experience. 
 
-# Is there a way to keep a running scoreboard, set goals, or progress over multiple sprints?
+While Sprinto is a non-sentient entity and currently has no feelings on the matter one way or the other, I am working to rectify this through the development of a conscious-aspect module, which simply uses a 7805 regulator on a +12V supply to rethermalize non-baryonic dust over a germanium detector with a 153-day DAMA/LIBRA modulation phase. This limits qualia production to two linear iterations per year, but the spectral checkplot has begun chirping like a four-bar linkage, which could mean, assuming symmetry has held, that it's already begun to keystone, so I just need to filter the rich presence noise feeding into the dead band and Sprinto will be ready to answer basic identity-relation questions all by itself probably by next week.
+
+# Is there a way to keep a running scoreboard, set goals, or track progress over multiple sprints?
 
 No, sorry. Keeping track of sprints is high on my to-do list and I'd like to add these sorts of features eventually.
 
