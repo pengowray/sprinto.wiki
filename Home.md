@@ -36,14 +36,14 @@ Join once a sprint is started. You must join your own sprint too. [FAQ: Why? So 
 | Command | Description |
 | --- | --- |
 | `_wc 10150` | When time's up, declare the word count of your document is now 10,150. If you started with 0 words, your word count might look more like `_wc 150`. |
-| `_wc 10150 final` | Give your final word count early, before the sprint is over. This way Sprinto won't expect another `_wc` from you after time's up. It's not truly "final"—you can still update your word count again. [#TODO:] |
 | `_wc 0 new` | At the end of a sprint you may wish to simply declare that you've written no new words at all. |
 | `_wc 150 new` | If you know how many _new_ words you've written, but perhaps changed documents or lost track of your starting word count, you can just declare how many of your words are `new`. |
 | `_wc +50` | Add another 50 new words to your count. Perhaps from your second manuscript. |
+| `_wc 10150 final` | Give your final word count early, before the sprint is over. This way Sprinto won't wait for another `_wc` from you after time's up. |
 | `_join 15000` | Note: you can rejoin a sprint with a new number of starting words before giving your `wc`. Sometimes that's easier. |
 | `_join just 200 final` | Late to the party? Forgot to join? Dive-bomb in just before the finish line with just your final tally. You can't use this to join a sprint before it's fully underway. |
 | Why are there so many commands? | The first one is all you need to use. The rest are just for your convince. |
 
 <!--
 too much info
- | `_wc 110 new final` | You can also combine `final` with `new`. (This command roughly means "I have 110 new words since the sprint started, and don't ask me again") |  -->
+
