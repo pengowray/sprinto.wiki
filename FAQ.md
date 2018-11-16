@@ -1,4 +1,4 @@
-# Why do you need to join your own sprint? Shouldn't I join automatically?
+# Why do I need to join my own sprint? Shouldn't I join automatically?
 
 It's like this so other people in the channel can easily follow your lead and join too without having to look up documentation on how to do it. Unfortunately if you're running sprints by yourself this gives you an extra step, but overall it works better this way.
 
