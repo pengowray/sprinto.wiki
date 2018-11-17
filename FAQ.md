@@ -18,10 +18,10 @@ C# (net core) using the Discord.Net package and MongoDB. In production he runs o
 
 # Is Sprinto's source code available?
 
-I've released the [TimeSpan parser](https://github.com/quole/TimeSpanParser), which I wrote for Sprinto, under an MIT license. Sprinto's full source code has not yet been released. I would like to release it eventually though. If you have a good, compelling reason for me to spend time getting it ready for public release, like if you're an experienced developer who wants to help, then please let me know.
+I've released the [TimeSpanParser](https://github.com/quole/TimeSpanParser)—which I wrote for Sprinto—under an MIT license. Sprinto's full source code has not yet been released. I would like to release it eventually though. If you have a wonderfully compelling reason for me to spend time getting it ready for public release, like if you're an experienced developer who wants to help, then please let me know.
 
-# Why did you make Sprinto?
+# Why did you create Sprinto?
 
-I saw the need for a good Sprint bot and thought (incorrectly) the project would have a simple, limited scope so I could complete the project quickly.
+I saw the need for a good Sprint bot. The project looked like it would have a small, limited scope (incorrect), that I could complete quickly (also incorrect), and then I could move onto bigger and better Discord bots (I haven't), and it would encourage me to write more (nope, I've been too busy maintaining Sprinto).
 
 # When did Sprinto achieve consciousness?
