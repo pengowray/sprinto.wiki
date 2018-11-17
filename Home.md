@@ -22,14 +22,14 @@ Write with your friends! Run a sprint and compete with your writing group! Focus
 
 | Command | Description |
 | --- | --- |
-| `_cancel` | If Sprinto didn't understand your `_sprint` command you can cancel it and start over. Note that if others join, you might need them to `_cancel` too. |
+| `_cancel` | If Sprinto didn't understand your `_sprint` command you can cancel it and start over. Note that if others have joined your sprint, you might need them to `_cancel` too. |
 
 ## Join a sprint
-Join once a sprint is started. You must join your own sprint too. [FAQ: Why? So those new to the sprint can see how to and follow your lead.]
+Join once a sprint is started. 
 
 | Command | Description |
 | --- | --- |
-| `_join` | Join the active sprint (with no starting words) |
+| `_join` | Join the active sprint (with no starting words). Note: You must join your own sprint too. |
 | `_join 10000` | Join with 10,000 words (This is the word count of the document you're working on) |
 
 ## Some different ways to declare or update your word count
@@ -39,11 +39,18 @@ Join once a sprint is started. You must join your own sprint too. [FAQ: Why? So 
 | `_wc 0 new` | At the end of a sprint you may wish to simply declare that you've written no new words at all. |
 | `_wc 150 new` | If you know how many _new_ words you've written, but perhaps changed documents or lost track of your starting word count, you can just declare how many of your words are `new`. |
 | `_wc +50` | Add another 50 new words to your count. Perhaps from your second manuscript. |
-| `_wc 10150 final` | Give your final word count early, before the sprint is over. This way Sprinto won't wait for another `_wc` from you after time's up. |
+| `_wc 10150 final` | Give your final word count early, before the sprint is over. This way Sprinto won't wait for another `_wc` from you after time's up. `#TODO: better feedback to the user when using final` |
 | `_join 15000` | Note: you can rejoin a sprint with a new number of starting words before giving your `wc`. Sometimes that's easier. |
 | `_join just 200 final` | Late to the party? Forgot to join? Dive-bomb in just before the finish line with just your final tally. You can't use this to join a sprint before it's fully underway. |
-| Why are there so many commands? | The first one is all you need to use. The rest are just for your convince. |
+| Why are there so many commands? | The top one is all you need to use. The rest are just for your convenience. |
 
-<!--
-too much info
+## More commands
 
+| Command | Description |
+| --- | --- |
+| `_time` | How long is remaining? |
+| `_leave` | Leave a sprint you have joined |
+| `_cancel` | Cancel the active sprint |
+| `_help` | Show help in the channel. You can also DM @Sprinto |
+| `_invite` | Generate a link to invite Sprinto to your own Discord server |
+| `_feedback ...` | Give your your suggestions and improvement ideas. A copy will be posted anonymously on the Sprinto Planet support guild. ⟨discord.gg/jWBcCYQ⟩ Please join to see the dev's response |
