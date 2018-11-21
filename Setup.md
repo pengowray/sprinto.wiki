@@ -2,7 +2,7 @@
 
 **Steps:**
 
-1. **[Invite Sprinto](https://discordapp.com/oauth2/authorize?client_id=421646775749967872&scope=bot&permissions=268439808)** — Bring Sprinto to your Discord server, or pass this link to the server owner or someone who has permission to add bots. _Alternative links: [The **Join** button on Sprinto's DiscordBots page](https://discordbots.org/bot/421646775749967872); or use Sprinto's `_invite`_ command.
+1. **[Invite Sprinto](https://discordapp.com/oauth2/authorize?client_id=421646775749967872&scope=bot&permissions=268439808)** — Bring Sprinto to your Discord server, or pass this link to the server owner or someone who has permission to add bots. _Alternative links: [The **Join** button on Sprinto's DiscordBots page](https://discordbots.org/bot/421646775749967872); or use Sprinto's `_invite`_ command. All permissions are optional.
 
 2. That's it. You're ready to Sprint!
 
