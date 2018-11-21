@@ -2,7 +2,7 @@
 
 **Steps:**
 
-1. **[Invite Sprinto](https://discordapp.com/oauth2/authorize?client_id=421646775749967872&scope=bot&permissions=0)** — Bring Sprinto to your Discord server, or pass this link to the server owner or someone who has permission to add bots. _Alternative links: [The **Join** button on Sprinto's DiscordBots page](https://discordbots.org/bot/421646775749967872); or use Sprinto's `_invite`_ command.
+1. **[Invite Sprinto](https://discordapp.com/oauth2/authorize?client_id=421646775749967872&scope=bot&permissions=268439808)** — Bring Sprinto to your Discord server, or pass this link to the server owner or someone who has permission to add bots. _Alternative links: [The **Join** button on Sprinto's DiscordBots page](https://discordbots.org/bot/421646775749967872); or use Sprinto's `_invite`_ command.
 
 2. That's it. You're ready to Sprint!
 
@@ -14,9 +14,9 @@
 
 5. What about **Sprinto's permissions**? Sprinto currently needs no more than the default permissions which @everyone will have by default: to "Read Messages", "Send Messages" and (optionally`*`) "Read Message History".
 
-6. So then why did Sprinto ask for other permissions when I invited Sprinto? These are for future features. Until recently Sprinto asked for no permissions, so use the "invite" link in footer to re-invite him to add these permissions. Sprinto will need the following permissions for planned features: manage roles, send TTS messages, priority speaker. But he'll continue to work without any special permissions.
+6. So then why did Sprinto ask for other permissions when I invited Sprinto? These are for future features. Until recently Sprinto asked for no permissions, so use the "invite" link at the top of the page to re-invite him to add these permissions. Sprinto will need the following permissions for planned features: manage roles, send TTS messages, priority speaker. But he'll continue to work without any special permissions.
 
-7. Sprints in the wrong rooms? If you're worried about users starting sprints outside of the sprint rooms, you can remove Sprinto's "Send Messages" permission in rooms you don't want Sprinto to respond in, or remove his "Read Messages" permission in channels you don't want Sprinto seen in. You can also order his role to place him higher in the members list to help user find the Sprint bot. (He won't have his own default role if he's only got default permissions, so invite him again with more permissions. Link in the footer.)
+7. Sprints in the wrong rooms? If you're worried about users starting sprints outside of the sprint rooms, you can remove Sprinto's "Send Messages" permission in rooms you don't want Sprinto to respond in, or remove his "Read Messages" permission in channels you don't want Sprinto seen in. You can also order his role to place him higher in the members list to help user find the Sprint bot. (He won't have his own default role if he's only got default permissions)
 
 8. How about changing **the prefix**? Sprinto responds to commands starting with an underscore (`_`) or a mention (`@Sprinto`). If this conflicts with another bot in your sprinting channel, please request a prefix change on Sprinto's support discord server (Sprinto Planet). Use `@Sprinto prefix` to check the current prefix on your server. I haven't made the prefix user-configurable yet because no one's ever had a problem with it or even mentioned it.
 
