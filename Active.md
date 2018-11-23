@@ -1,3 +1,0 @@
-# @Active Sprinter
-
-Coming soon
