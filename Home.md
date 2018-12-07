@@ -38,22 +38,19 @@ Join once a sprint is started.
 | `_wc 10150` | When time's up, declare the word count of your document is now 10,150. If you started with 0 words, your word count might look more like `_wc 150`. |
 | `_wc 0 new` | At the end of a sprint you may wish to simply declare that you've written no new words at all. |
 | `_wc 150 new` | If you know how many _new_ words you've written, but perhaps changed documents or lost track of your starting word count, you can just declare how many of your words are `new`. |
-| `_wc +50` | Add another 50 new words to your count. Perhaps from your second manuscript. |
+| `_wc +50` or `_wc add 50` | Add another 50 new words to your count. Perhaps from your second manuscript. |
 | `_wc 10150 final` | Give your final word count early, before the sprint is over. This way Sprinto won't wait for another `_wc` from you after time's up. `#TODO: better feedback to the user when using final` |
 | `_join 15000` | You can rejoin a sprint with a different number of starting words before giving your `wc`. Sometimes it's easier. |
 | `_join just 200 final` | Late to the party? Forgot to join? Dive-bomb in just before the finish line with just your final tally and surprise everyone! You can't use this to join a sprint before it's fully underway. |
 | Why are there so many commands? | The top one is all you need to use. The rest are just for your convenience. |
 
-## More commands
+## More sprint-related commands
 
 | Command | Description |
 | --- | --- |
 | `_time` | How long is remaining? |
 | `_leave` | Leave a sprint you have joined |
 | `_cancel` | Cancel the active sprint |
-| `_help` | Show help in the channel. You can also DM @Sprinto |
-| `_invite` | Generate a link to invite Sprinto to your own Discord server |
-| `_feedback ...` | Give your your suggestions and improvement ideas. A copy will be posted anonymously on the Sprinto Planet support guild. ⟨discord.gg/jWBcCYQ⟩ Please join to see the dev's response |
 
 ## Pings
 
@@ -67,3 +64,21 @@ After a sprint, participants will be tagged at the start future sprints. After t
 | `_always` | Be included in the pings at the start of all future sprints in this channel, until you change the setting again. |
 | `_never` | Never ping you at the start of the sprints, even after you've done one. |
 | `_pingstatus` | Check your ping status |
+
+## General commands
+
+| Command | Description |
+| --- | --- |
+| `_help` | Show help in the channel. It's not as complete as the help on this wiki. |
+| `_invite` | Generate a link to invite Sprinto to your own Discord server |
+| `_feedback ...` | Give your your suggestions and improvement ideas. A copy will be posted anonymously on the Sprinto Planet support guild. ⟨discord.gg/jWBcCYQ⟩ Please join to see the dev's response |
+
+## Fun / misc commands
+
+| Command | Description |
+| --- | --- |
+| `_dare` | Get a writing dare (via [nanowrimo.org](https://nanowrimo.org/word_sprints)) |
+
+## Admin commands
+
+_See: [[SprintMC]]_
