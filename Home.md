@@ -63,7 +63,7 @@ After a sprint, participants will be tagged at the start future sprints. After t
 | --- | --- |
 | `_forgetme` | Sprinto wont ping you at the start of sprints until after you join another one. |
 | `_pingme` | Sprinto will ping you at the start of the next 3 sprints in this channel. |
-| `_pingme n` | Choose how many sprints to be pinged at the start of. (e.g. 1 or 10). This will become your default number after finishing a sprint. `_pingme 3` to set it back to the default. |
+| `_pingme 10` | Choose how many sprints to be pinged at the start of. (e.g. 1 or 10). This will become your default number after finishing a sprint. `_pingme 3` to set it back to the default. |
 | `_always` | Be included in the pings at the start of all future sprints in this channel, until you change the setting again. |
 | `_never` | Never ping you at the start of the sprints, even after you've done one. |
 | `_pingstatus` | Check your ping status |
