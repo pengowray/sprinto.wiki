@@ -21,6 +21,6 @@ See [[Home]] for Sprinto's main commands.
 | `_final 1200` | Finalize your word count with 1200 total words. Same as `_wc 1200 final` |
 | `_starting 1000`| aka `_tare`. Change your starting word count without changing your current word count. I'm not sure why you'd want to do this but I've added it anyway. Typically you'd just `_join` again with a different starting word count, and then set your new `_wc`. |
 | `_rejoin` | Rejoin a sprint you left with `_leave`, restoring your previous word count. |
-| `_status` | Check your word count and time remaining. Will give your `_pingstatus` if no sprint is running |
+| `_status` | Check your word count, time remaining and number of active sprinters. Will give your `_pingstatus` if no sprint is running |
 | `_close` `_stop` `_end` | Each will tell you to use `_cancel` instead |
 <!-- | `_wc reset`| Same as `_wc 0 new` | -->
