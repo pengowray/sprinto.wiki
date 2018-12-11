@@ -75,10 +75,12 @@ After a sprint, participants will be tagged at the start future sprints. After t
 
 ## Fun / misc commands
 
+→ _See also: [[More miscellaneous commands|MiscCommands]] (nothing very useful or exciting)_
+
 | Command | Description |
 | --- | --- |
 | `_dare` | Get a writing dare (via [nanowrimo.org](https://nanowrimo.org/word_sprints)) |
 
 ## Admin commands
 
-_See: [[SprintMC]]_
+→ _See: [[SprintMC]]_
