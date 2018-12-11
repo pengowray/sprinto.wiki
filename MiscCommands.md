@@ -1,6 +1,8 @@
-Less useful commands
 
-# Misc commands
+
+# Miscellaneous commands
+
+Less useful commands
 
 | Command | Description |
 | --- | --- |
@@ -9,7 +11,9 @@ Less useful commands
 | `_invite` | Create an invite link to take Sprinto to another server. Also gives a link to the support server. (Both links are in the footer of this wiki) |
 | `_sprintmc` | Just tells you about the [[SprintMC]] role, and provides help to set it up. |
 
-# Sprint-related miscellaneous commands
+## Sprint-related
+
+See [[Home]] for Sprinto's main commands.
 
 | Command | Description |
 | --- | --- |
