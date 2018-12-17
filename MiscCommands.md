@@ -10,6 +10,7 @@ Less useful commands
 | `_parse [time]` | Test Sprinto's time parser. e.g. `_parse 1 day 3,000,000 seconds` — see [TimeSpanParser](https://github.com/quole/TimeSpanParser) for more. |
 | `_invite` | Create an invite link to take Sprinto to another server. Also gives a link to the support server. (Both links are in the footer of this wiki) |
 | `_sprintmc` | Just tells you about the [[SprintMC]] role, and provides help to set it up. |
+| `_refresh_active_role` | Moves people in and out of the `@Active Sprinter` role, in case some people are stuck in the wrong place. |
 
 ## Sprint-related
 
