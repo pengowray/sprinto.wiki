@@ -6,7 +6,7 @@ Commands available to Sprint MCs (including guild administrators). A Sprint MC i
 | `_sprint please` | Begin a sprint which cannot be cancelled except by a Sprint MC |
 | `_nudge please` | Move the sprint on to the next stage immediately, typically only used for testing or debugging purposes. |
 
-Commands available to guild administrators:
+Commands available to guild administrators and members with "Manage Roles" or "Manage Server" permissions:
 
 | Command | Description |
 | --- | --- |
