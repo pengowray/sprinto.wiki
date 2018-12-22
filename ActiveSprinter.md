@@ -4,6 +4,7 @@ These commands are available to guild administrators and members with "Manage Ro
 | --- | --- |
 | `_create_active_role` | Create a role named `@Active Sprinters` for Sprinto to use on your server. The role is created as _mentionable_, _hoisted_ under Sprinto's highest role, and with no permissions nor color. If can't be created, it will tell you why.
 | `_repair_active_role` | Sets the `@Active Sprinters` role to be hoisted, mentionable and its position to be under Sprinto's highest role. |
+| `_refresh_active_role` | (Can be used by anyone) Moves people in and out of the `@Active Sprinter` role, in case some people are stuck in the wrong place. (In theory, shouldn't ever be needed) |
 
 Admins can use `_create_active_role` to set up an `@Active Sprinter` role. Once it's created, anyone who joins a sprint will now get automatically added to the `@Active Sprinter` role during the sprint. You can use this to make sprinters visible on the members list, which also gives a hint to people on your server that a sprint is happening.
 
