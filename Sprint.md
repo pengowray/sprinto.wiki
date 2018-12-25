@@ -10,7 +10,7 @@ You can include one `<duration>`, one `<when>`, one `<preset>`, and any number o
 | --- | --- |--- |
 | `<minutes>` | `_sprint 5` | 5 minutes |
 | `for <minutes>` | `_sprint for 5` | 5 minutes |
-| `hel` | `_sprint hel` | Sprinto spins the wheel and starts a Sprint usually between 10 and 25 minutes, with a tiny chance of being around 5 or 40 minutes |
+| `hel` | `_sprint hel` | "however long" — Sprinto spins the wheel and starts a Sprint usually between 10 and 25 minutes, with a tiny chance of being around 5 or 40 minutes |
 | `until :<MM>` | until :45 | From the start time until quarter-to (in almost all timezones) |
 
 ## When?
