@@ -22,7 +22,7 @@ You can include one `<duration>`, one `<when>`, one `<preset>`, and any number o
 | `now` | `_sprint now` | Start immediately |
 | `next <minute>` | `_sprint next 5` | When the big hand is pointing to a number |
 
-also accepted: soon, later, in a bit, in a few, in a few ticks
+also accepted: soon` (in 2–3 minutes), `in a bit` (in 3–8 minutes), `later` (15–20 mins), `in a few` (3–5m), `in a few ticks` (30–60s)
 
 ## Presets
 
