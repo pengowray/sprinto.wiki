@@ -10,13 +10,13 @@ Write with your friends! Run a sprint and compete with your writing group! Focus
 | `_sprint 10` | `_sprint for 10` | Start a 10 minute sprint (can change it to up to 60 minutes) |
 | `_sprint in 5` | `_sprint for 15 in 5` | Start a sprint in 5 minutes time. |
 | `_sprint 20 5` | `_sprint for 20 in 5` | |
-| `_sprint at :15 ` | `_sprint for 15 at :15` | It's easier for sprinters to keep track if the start and end times line up with clock time. The `:` is optional. |
+| `_sprint :45 ` | `_sprint for 15 at :45` | It's easier for sprinters to keep track if the start and end times line up with clock time. |
 | `_sprint iab` | `_sprint for 15 mins in a bit` | Sprinto will find a nice 'round numbered' time to start the sprint in the next 3 to 8 minutes. |
 | `_sprint quick` | `_sprint for 5 in 30 endtime 90s` | Start a 5 minute sprint in 30 seconds, also with reduced time to give your final word count. |
 | `_sprint hel` | `_sprint for however long in 1 min` | Sprinto spins the wheel and starts a Sprint usually between 10 and 25 minutes, with a tiny chance of being around 5 or 40 minutes. You can also combine this, e.g. `_sprint hel iab` |
 | `_sprint marathon` | `_sprint for 60 grace 10 next 5 endtime 5` | Sprint a marathon (start in 10 to 15 minutes; for 60 minutes; 5 minutes for your final word count) |
 
-`TODO: even more advanced options`
+→ _[[Sprint command in detail|Sprint]]_ (list of full sprint options)
 
 ## Oops?
 
