@@ -2,7 +2,7 @@
 
 `_sprint <when> <duration> <other>`
 
-You can include one `<duration>`, one `<when>`, one `<preset>`, and any number of `<other>` parameters.
+You can include one `<duration>`, one `<when>`, one `<preset>`, and any number of `<other>` parameters. They can be in any order.
 
 ## Duration (how long?)
 
@@ -11,16 +11,15 @@ You can include one `<duration>`, one `<when>`, one `<preset>`, and any number o
 | `<minutes>` | `_sprint 5` | 5 minutes |
 | `for <minutes>` | `_sprint for 5` | 5 minutes |
 | `hel` | `_sprint hel` | Sprinto spins the wheel and starts a Sprint usually between 10 and 25 minutes, with a tiny chance of being around 5 or 40 minutes |
-| `until :<MM>` | until :45 | From now until quarter-to (in most timezones) |
+| `until :<MM>` | until :45 | From the start time until quarter-to (in almost all timezones) |
 
 ## When?
 
 | Parameter | Example | When will the sprint start |
 | --- |--- |--- |
 | `in <minutes>` | `_sprint in 5` | In 5 minutes |
-| `in <seconds> seconds` | `_sprint in 300 seconds` or `_sprint in 300s` | In 5 minutes |
 | `at :<MM>` | `_sprint at :30` |  At half past the hour (for almost all timezones) |
-| `now` | `_sprint now` | |
+| `now` | `_sprint now` | Start immediately |
 | `next <minute>` | `_sprint next 5` | When the big hand is pointing to a number |
 
 also accepted: soon, later, in a bit, in a few, in a few ticks
