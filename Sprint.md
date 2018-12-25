@@ -2,7 +2,16 @@
 
 `_sprint <when> <duration> <other>`
 
-You can include one `<when>`, one `<duration>`, one `<preset>`, and any number of `<other>` parameters.
+You can include one `<duration>`, one `<when>`, one `<preset>`, and any number of `<other>` parameters.
+
+## Duration (how long?)
+
+| Parameter | Example | How long will the sprint be? |
+| --- | --- |--- |
+| `<minutes>` | `_sprint 5` | 5 minutes |
+| `for <minutes>` | `_sprint for 5` | 5 minutes |
+| `hel` | `_sprint hel` | Sprinto spins the wheel and starts a Sprint usually between 10 and 25 minutes, with a tiny chance of being around 5 or 40 minutes |
+| `until :<MM>` | until :45 | From now until quarter-to (in most timezones) |
 
 ## When?
 
@@ -16,21 +25,13 @@ You can include one `<when>`, one `<duration>`, one `<preset>`, and any number o
 
 also accepted: soon, later, in a bit, in a few, in a few ticks
 
-## Duration (how long?)
-
-| Parameter | Example | How long will the sprint be? |
-| --- | --- |--- |
-| `<minutes>` | `_sprint 5` | 5 minutes |
-| `for <minutes>` | `_sprint for 5` | 5 minutes |
-| `hel` | `_sprint hel` | Sprinto spins the wheel and starts a Sprint usually between 10 and 25 minutes, with a tiny chance of being around 5 or 40 minutes |
-| `until :<MM>` | until :45 | From now until quarter-to (in most timezones) |
-
 ## Presets
 
 Convenient ways to start a sprint. 
 
 | Preset | Meaning |
 | --- | --- |
+| (default) | `_sprint for 15m in 1m endtime 3m` (the default if no parameters are given) |
 | `quick` | `_sprint for 5m in 30s endtime 90s` |
 | `long` | `_sprint 30 grace 10 next 5` (sprint for 30m in 10 to 15 minutes) |
 | `marathon` | `_sprint for 60 grace 10 next 5 endtime 5` (for 60 minutes; start in 10 to 15 minutes; 5 minutes for your final word count) |
