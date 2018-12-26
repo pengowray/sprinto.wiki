@@ -17,8 +17,9 @@ You can include one `<duration>`, one `<when>`, one `<preset>`, and any number o
 
 | Parameter | Example | When will the example sprint start |
 | --- | --- | --- |
+| `<minutes> <minutes>` | `_sprint 15 5` | In 5 minutes. (The first `<minutes>` is the duration) |
 | `in <minutes>` | `_sprint in 5` | In 5 minutes |
-| `at :<MM>` | `_sprint at :30` |  At half past the hour (for almost all timezones) |
+| `at :<MM>` | `_sprint at :30` |  At half past the hour (for almost all timezones). You can leave off either the `:` or the word `at`. |
 | `now` | `_sprint now` | Start immediately |
 | `next <minute>` | `_sprint next 5` | The next time the big hand is pointing to a number (a multiple of 5 minutes) |
 | `in <minutes> to <minutes>` | `_sprint in 5 to 10` | If you ran this sprint command at 7:14 the sprint would start at 7:20 (in 6 minutes). Sprinto finds the best (roundest) time to start your sprint in the period given. |
