@@ -21,7 +21,7 @@ You can include one `<duration>`, one `<when>`, one `<preset>`, and any number o
 | `at :<MM>` | `_sprint at :30` |  At half past the hour (for almost all timezones) |
 | `now` | `_sprint now` | Start immediately |
 | `next <minute>` | `_sprint next 5` | The next time the big hand is pointing to a number (a multiple of 5 minutes) |
-| `in <minutes> to <minutes>` | `_sprint in 5 to 10` | If you ran this sprint command at 7:14 the sprint would start at 7:20. Sprinto finds the best (roundest) time to start your sprint in the period given. |
+| `in <minutes> to <minutes>` | `_sprint in 5 to 10` | If you ran this sprint command at 7:14 the sprint would start at 7:20 (in 6 minutes). Sprinto finds the best (roundest) time to start your sprint in the period given. |
 <!--TODO: next <minute> grace <minute> -->
 
 Shortcuts: (finds a nice "round" time to start between these times)
