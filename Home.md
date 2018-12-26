@@ -4,7 +4,7 @@ Write with your friends! Run a sprint and compete with your writing group! Focus
 
 ## Popular and fun ways to start a sprint
 
-→ see also: _[[_sprint command explained|Sprint]]_ (with full list of sprint options)
+→ see also: _[[Sprint command explained|Sprint]]_ (with full list of sprint options)
 
 | Command | Longer alternative | Description |
 | --- | --- |  --- |
