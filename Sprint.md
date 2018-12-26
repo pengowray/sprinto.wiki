@@ -53,11 +53,11 @@ Please send feedback if you have suggestions for other presets or shortcuts.
 ## Other
 | Keyword | Meaning |
 | --- | --- |
-<!-- | `help` | Gives you a link to this wiki page | -->
 | `quiet` or `quietly` | Don't ping anyone to announce the sprint. |
 | `endtime <minutes>` | How long sprinters have to give their final word count (3 minutes by default) |
 | `noff` | "no fast finish" — Always wait the full time for final word counts before showing the final results (instead of speeding it up if everyone's given their word counts). Defaults to 3 minutes. |
 <!-- | `delay <minutes>` | (removed) Delay the opening of the sprint by this many minutes. I've effectively removed this feature as it didn't seem useful. I can enable it on your server if you really want but you'll have to let me know why you want it). If your start time is too far into the future, part of the time will be converted into a delay. | -->
+<!-- | `help` | Gives you a link to this wiki page | -->
 
 ## `<minutes>`
 
