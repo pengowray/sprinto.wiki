@@ -1,6 +1,6 @@
 # Sprint Command in detail
 
-`_sprint <when> <duration> <other>`
+`_sprint <duration> <when> <preset> <other>`
 
 You can include one `<duration>`, one `<when>`, one `<preset>`, and any number of `<other>` parameters. They can be in any order.
 
