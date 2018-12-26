@@ -15,14 +15,24 @@ You can include one `<duration>`, one `<when>`, one `<preset>`, and any number o
 
 ## When?
 
-| Parameter | Example | When will the sprint start |
-| --- |--- |--- |
+| Parameter | Example | When will the example sprint start |
+| --- | --- | --- |
 | `in <minutes>` | `_sprint in 5` | In 5 minutes |
 | `at :<MM>` | `_sprint at :30` |  At half past the hour (for almost all timezones) |
 | `now` | `_sprint now` | Start immediately |
-| `next <minute>` | `_sprint next 5` | When the big hand is pointing to a number |
+| `next <minute>` | `_sprint next 5` | The next time the big hand is pointing to a number (a multiple of 5 minutes) |
+| `in <minutes> to <minutes>` | `_sprint in 5 to 10` | If you ran this sprint command at 7:14 the sprint would start at 7:20. Sprinto finds the best (roundest) time to start your sprint in the period given. |
+<!--TODO: next <minute> grace <minute> -->
 
-also accepted: `soon` (in 2–3 minutes), `in a bit` (in 3–8 minutes), `later` (15–20 mins), `in a few` (3–5m), `in a few ticks` (30–60s)
+Shortcuts: (finds a nice "round" time to start between these times)
+
+| Parameter | When will the sprint start |
+| --- | --- |
+| `in a few ticks` | in 30s to 60s |
+| `soon` | in 2 to 3 minutes | 
+| `in a few` or `iaf` | in 3 to 5 mins |
+| `in a bit` or `iab` | in 3 to 8 mins |
+| `later` | in 15 to 20 mins |
 
 ## Presets
 
@@ -30,13 +40,13 @@ Convenient ways to start a sprint.
 
 | Preset | Meaning |
 | --- | --- |
-| (default) | `_sprint for 15m in 1m endtime 3m` (the default if no parameters are given) |
+| (default) | `_sprint for 15m in 1m endtime 3m` |
 | `quick` | `_sprint for 5m in 30s endtime 90s` |
-| `long` | `_sprint 30 grace 10 next 5` (sprint for 30m in 10 to 15 minutes) |
-| `marathon` | `_sprint for 60 grace 10 next 5 endtime 5` (for 60 minutes; start in 10 to 15 minutes; 5 minutes for your final word count) |
+| `long` | `_sprint 30 in 10 to 15` |
+| `marathon` | `_sprint for 60 in 10 to 15 endtime 5`|
 <!-- | `just` | `_sprint now` | -->
 
-You can override any part of a presets. For example, `_sprint quick 10` will `_sprint for 10 minutes in 30 seconds, endtime 90s`
+You can override any part of a preset. For example, `_sprint quick 10` will `_sprint for 10 minutes in 30 seconds endtime 90s`
 
 ## Other
 | Keyword | Meaning |
@@ -44,7 +54,7 @@ You can override any part of a presets. For example, `_sprint quick 10` will `_s
 | `quiet` or `quietly` | Don't ping anyone to announce the sprint. |
 | `endtime <minutes>` | How long sprinters have to give their final word count (3 minutes by default) |
 | `noff` | "no fast finish" — Always wait the full time for final word counts before showing the final results (instead of speeding it up if everyone's given their word counts). Defaults to 3 minutes. |
-| `delay <minutes>` | Delay the opening of the sprint by this many minutes. I'm considering removing this feature if no one finds it useful (so let me know if you do). If your start time is too far into the future, part of the time will be converted into a delay. |
+<!-- | `delay <minutes>` | (removed) Delay the opening of the sprint by this many minutes. I've effectively removed this feature as it didn't seem useful. I can enable it on your server if you really want but you'll have to let me know why you want it). If your start time is too far into the future, part of the time will be converted into a delay. | -->
 
 ## `<Minutes>`
 
