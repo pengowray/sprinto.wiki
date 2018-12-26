@@ -31,8 +31,8 @@ Shortcuts: (finds a nice "round" time to start between these times)
 | --- | --- |
 | `in a few ticks` | in 30s to 60s |
 | `soon` | in 2 to 3 minutes | 
-| `in a few` or `iaf` | in 3 to 5 mins |
-| `in a bit` or `iab` | in 3 to 8 mins |
+| `iaf` or `in a few` | in 3 to 5 mins |
+| `iab` or `in a bit` | in 3 to 8 mins |
 | `later` | in 15 to 20 mins |
 
 ## Presets
