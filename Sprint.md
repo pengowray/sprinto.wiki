@@ -21,8 +21,8 @@ You can include one `<duration>`, one `<when>`, one `<preset>`, and any number o
 | `in <minutes>` | `_sprint in 5` | In 5 minutes |
 | `at :<MM>` | `_sprint at :30` |  At half past the hour (for almost all timezones). You can leave off either the `:` or the word `at`. |
 | `now` | `_sprint now` | Start immediately |
-| `next <minute>` | `_sprint next 5` | The next time the big hand is pointing to a number (a multiple of 5 minutes) |
-| `in <minutes> to <minutes>` | `_sprint in 5 to 10` | If you ran this sprint command at 7:14 the sprint would start at 7:20 (in 6 minutes). Sprinto finds the best (roundest) time to start your sprint in the period given. |
+| `next <minute>` | `_sprint next 5` | Start once the big hand of your clock is pointing directly at a number (a multiple of 5 minutes) |
+| `in <minutes> to <minutes>` | `_sprint in 5 to 10` | Starts the sprint in 5 to 10 minutes. If you ran this sprint command at 7:14, the sprint would start at 7:20 (in 6 minutes). Sprinto finds the best (roundest) time to start your sprint in the period given. |
 <!--TODO: next <minute> grace <minute> -->
 
 Shortcuts: (finds a nice "round" time to start between these times)
@@ -52,6 +52,7 @@ You can override any part of a preset. For example, `_sprint quick 10` will `_sp
 ## Other
 | Keyword | Meaning |
 | --- | --- |
+| `help` | Gives you a link to this wiki page |
 | `quiet` or `quietly` | Don't ping anyone to announce the sprint. |
 | `endtime <minutes>` | How long sprinters have to give their final word count (3 minutes by default) |
 | `noff` | "no fast finish" — Always wait the full time for final word counts before showing the final results (instead of speeding it up if everyone's given their word counts). Defaults to 3 minutes. |
@@ -60,3 +61,16 @@ You can override any part of a preset. For example, `_sprint quick 10` will `_sp
 ## `<Minutes>`
 
 Anywhere you use `<Minutes>` you can also use seconds, e.g. `_sprint for 1000 seconds` or whatever you like really, e.g. `_sprint for .01 day` or `_sprint for 10:30`. Sprinto uses [TimeSpanParser](https://github.com/quole/TimeSpanParser), which was developed for Sprinto.
+
+## `:<MM>`
+
+Where you see `:<MM>` it refers to a clock time without the hours. For example, to start a sprint at 7:35pm, you'd use `_sprint at :35`. There's no ambiguity because he can only start sprints less than an hour in advance. Sprinto doesn't know your timezone.
+
+Use `_sprint now` to start a sprint immediately. If you try to start a sprint `at :35` when it's currently 7:35, Sprinto will think you want to start in about an hour (because 7:35:00 has already passed, so 8:35:00 is the next match for `:35`).
+
+> Newfoundland, India, Iran, Afghanistan, Burma, Sri Lanka, the Marquesas, as well as parts of Australia use half-hour deviations from standard time, and some nations, such as Nepal, and some provinces, such as the Chatham Islands of New Zealand, use quarter-hour deviations. 
+> — via Wikipedia, "[Time zone](https://en.wikipedia.org/wiki/Time_zone)"
+
+Sorry, Sprinto can't adjust for Adelaidians and other half-hour or quarter-hour deviants, so just pretend you're anywhere else in the world when using the `at :<MM>` and `until :<MM>` parameters please. If this is an actual major issue for your Discord server, please let me know.
+
+Note you can leave off the colon (`:`) so long as you remember to include the keyword (`at` or `until`).
