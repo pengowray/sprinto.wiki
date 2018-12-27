@@ -8,15 +8,15 @@ You can include one `<duration>`, one `<when>`, one `<preset>`, and any number o
 
 | Parameter | Example | How long will the sprint be? |
 | --- | --- |--- |
-| `<minutes>` | `_sprint 5` | 5 minutes |
-| `for <minutes>` | `_sprint for 5` | 5 minutes |
+| `<minutes>` | `_sprint 20` | 20 minutes |
+| `for <minutes>` | `_sprint for 20` | 20 minutes |
 | `until :<MM>` | `_sprint until :45` | From the start time until quarter-to (in almost all timezones) |
 | `hel` | `_sprint hel` | "however long" — Sprinto spins the wheel and starts a Sprint usually between 10 and 25 minutes, with a tiny chance of being around 5 or 40 minutes |
 ## When?
 
 | Parameter | Example | When will the example sprint start |
 | --- | --- | --- |
-| `<minutes> <minutes>` | `_sprint 15 5` | In 5 minutes. (The first `<minutes>` is the duration) |
+| `<minutes> <minutes>` | `_sprint 20 5` | In 5 minutes, for 20 minutes. |
 | `in <minutes>` | `_sprint in 5` | In 5 minutes |
 | `at :<MM>` | `_sprint at :30` |  At half past the hour (for almost all timezones). You can leave off either the `:` or the word `at` (but not both). |
 | `now` | `_sprint now` | Start immediately |
