@@ -4,7 +4,7 @@ Write with your friends! Run a sprint and compete with your writing group! Focus
 
 ## Popular and fun ways to start a sprint
 
-→ see also: _[[Sprint command explained|Sprint]]_ (with full list of sprint options)
+→ see also: _[[Sprint command explained|Sprint]]_ (with full list of sprint options and presets)
 
 | Command | Longer alternative | Description |
 | --- | --- |  --- |
@@ -16,7 +16,7 @@ Write with your friends! Run a sprint and compete with your writing group! Focus
 | `_sprint iab` | `_sprint for 15 mins in a bit` | Sprinto will find a nice 'round numbered' time to start the sprint in the next 3 to 8 minutes. |
 | `_sprint quick` | `_sprint for 5 in 30 endtime 90s` | Start a 5 minute sprint in 30 seconds, also with reduced time to give your final word count. |
 | `_sprint hel` | `_sprint for however long in 1 min` | Sprinto spins the wheel and starts a Sprint usually between 10 and 25 minutes, with a tiny chance of being around 5 or 40 minutes. You can also combine this, e.g. `_sprint hel iab` |
-| `_sprint marathon` | `_sprint for 60 grace 10 next 5 endtime 5` | Sprint a marathon (start in 10 to 15 minutes; for 60 minutes; 5 minutes for your final word count) |
+| `_sprint marathon` | `_sprint for 60 in 10 to 15 endtime 5` | Sprint a marathon (start in 10 to 15 minutes; for 60 minutes; 5 minutes for your final word count) |
 
 ## Oops?
 
