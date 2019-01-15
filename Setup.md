@@ -22,7 +22,7 @@
 
 9. How about changing **the prefix**? Sprinto responds to commands starting with an underscore (`_`) or a mention (`@Sprinto`). If this conflicts with another bot in your sprinting channel, please request a prefix change on Sprinto's support discord server (Sprinto Planet). Use `@Sprinto prefix` to check the current prefix on your server. I haven't made the prefix user-configurable yet because no one's ever had a problem with it or even mentioned it.
 
-10. **Rename Sprinto** and give him a thematically suitable nickname on your server, such as Sir Sprinto Esquire.
+10. **Rename Sprinto** and give him a thematically suitable nickname on your server, such as Sir Sprinto Esquire. (Right-click on Sprinto and "Change Nickname")
 
 11. Feel free to **plug your writing server** on #plug-your-writing-server on Sprinto's support server.
 
