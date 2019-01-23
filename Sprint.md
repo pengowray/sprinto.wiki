@@ -40,10 +40,10 @@ Convenient ways to start a sprint.
 
 | Preset | Meaning |
 | --- | --- |
-| (default) | `_sprint for 15m in 1m endtime 3m` |
+| (default) | `_sprint for 15m in 1m` |
 | `quick` | `_sprint for 5m in 30s endtime 90s` |
-| `long` | `_sprint 30 in 10 to 15` |
-| `marathon` | `_sprint for 60 in 10 to 15 endtime 5`|
+| `long` | `_sprint 30 in 30s to 5m` |
+| `marathon` | `_sprint for 60 in 30s to 15m endtime 10`|
 <!-- | `just` | `_sprint now` | -->
 
 You can override any part of a preset. For example, `_sprint quick 10` will `_sprint for 10 minutes in 30 seconds endtime 90s`
@@ -74,6 +74,6 @@ Sprinto doesn't know your timezone, and assumes you have a more typical one. The
 > Newfoundland, India, Iran, Afghanistan, Burma, Sri Lanka, the Marquesas, as well as parts of Australia use half-hour deviations from standard time, and some nations, such as Nepal, and some provinces, such as the Chatham Islands of New Zealand, use quarter-hour deviations. 
 > — via Wikipedia, "[Time zone](https://en.wikipedia.org/wiki/Time_zone)"
 
-Sorry, Sprinto can't adjust for Adelaidians and other half-hour or quarter-hour deviants, so just pretend you're anywhere else in the world when using the `at :<MM>` and `until :<MM>` parameters please. If this is an actual major issue for your Discord server, please let me know.
+Sorry, Sprinto can't adjust for Adelaidians and other half-hour or quarter-hour deviants, so if you are a timezone deviant please just pretend you're anywhere else in the world when using the `at :<MM>` and `until :<MM>` parameters. If this is an actual major issue for your Discord server, please let me know.
 
 Note you can leave off the colon (`:`) so long as you remember to include the keyword `at` or `until`.
