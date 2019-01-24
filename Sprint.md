@@ -54,8 +54,8 @@ Please send feedback if you have suggestions for other presets or shortcuts.
 | Keyword | Meaning |
 | --- | --- |
 | `quiet` or `quietly` | Don't ping anyone to announce the sprint. |
-| `endtime <minutes>` | How long sprinters have to give their final word count (3 minutes by default) |
-| `noff` | "no fast finish" — Always wait the full time for final word counts before showing the final results (instead of speeding it up if everyone's given their word counts). Defaults to 3 minutes. |
+| `endtime <minutes>` | How long sprinters have to give their final word count. If you don't set this, the default ranges from 2 to 7.5 minutes depending on the length of your sprint. (calculated as: 1:30 min + 30s per 5 minutes of sprint) Use `_status` to check the endtime length for a running sprint. |
+| `noff` | "no fast finish" — Always wait the full ending time for final word counts before showing the final results (instead of speeding it up if everyone's given their word counts). |
 <!-- | `delay <minutes>` | (removed) Delay the opening of the sprint by this many minutes. I've effectively removed this feature as it didn't seem useful. I can enable it on your server if you really want but you'll have to let me know why you want it). If your start time is too far into the future, part of the time will be converted into a delay. | -->
 <!-- | `help` | Gives you a link to this wiki page | -->
 
