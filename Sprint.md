@@ -65,15 +65,17 @@ Anywhere you see `<minutes>` you can also use seconds, e.g. `_sprint for 1000 se
 
 ## `:<MM>`
 
-Where you see `:<MM>` it refers to a clock time without the hours. For example, to start a sprint at 7:35pm, you'd use `_sprint at :35`.
+Where you see `:<MM>` it refers to a clock time without the hours. For example, to start a sprint at 7:35pm, you'd use `_sprint at :35`. There's no ambiguity because Sprinto can only start sprints less than an hour in advance. 
 
 Use `_sprint now` to start a sprint immediately. If you try to start a sprint `at :35` when it's currently 7:35, Sprinto will think you want to start in about an hour (because 7:35:00 has already passed, so 8:35:00 is the next match for `:35`).
 
-Sprinto doesn't know your timezone, and assumes you have a more typical one. There's no ambiguity because he can only start sprints less than an hour in advance. 
+Note you can leave off the colon (`:`) so long as you remember to include the keyword `at` or `until`.
+
+### Timezone notes
+
+Sprinto doesn't know your timezone, and assumes you have a more typical one:
 
 > Newfoundland, India, Iran, Afghanistan, Burma, Sri Lanka, the Marquesas, as well as parts of Australia use half-hour deviations from standard time, and some nations, such as Nepal, and some provinces, such as the Chatham Islands of New Zealand, use quarter-hour deviations. 
 > — via Wikipedia, "[Time zone](https://en.wikipedia.org/wiki/Time_zone)"
 
 Sorry, Sprinto can't adjust for Adelaidians and other half-hour or quarter-hour deviants, so if you are a timezone deviant please just pretend you're anywhere else in the world when using the `at :<MM>` and `until :<MM>` parameters. If this is an actual major issue for your Discord server, please let me know.
-
-Note you can leave off the colon (`:`) so long as you remember to include the keyword `at` or `until`.
