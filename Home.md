@@ -36,8 +36,8 @@ Join once a sprint is started.
 | Command | Description |
 | --- | --- |
 | `_wc 10150` | When time's up, declare the word count of your document is now 10,150. If you started with 0 words, your word count might look more like `_wc 150`. |
-| `_wc 0 new` | At the end of a sprint you may wish to simply declare that you've written no new words at all. |
-| `_wc 150 new` | If you know how many _new_ words you've written, but perhaps changed documents or lost track of your starting word count, you can just declare how many of your words are `new`. |
+| `_wc -` | At the end of a sprint you may wish to simply leave your word count unchanged. Don't forget the dash `-` without it, Sprinto will just show your current word count. |
+| `_wc 150 new` | If you know how many _new_ words you've written, but perhaps changed documents or lost track of your starting word count, you can just declare how many of your words are `new` (written during the sprint). Use `_wc 0 new` to reset your word count. |
 | `_wc +50` or `_wc add 50` | Add another 50 new words to your count. Perhaps from your second manuscript. |
 | `_wc 10150 final` | Give your final word count early, before the sprint is over. This way Sprinto won't wait for another `_wc` from you after time's up. `#TODO: better feedback to the user when using final` |
 | `_join 15000` | You can rejoin a sprint with a different number of starting words before giving your `wc`. Sometimes it's easier. |
@@ -48,6 +48,7 @@ Join once a sprint is started.
 
 | Command | Description |
 | --- | --- |
+| `_wc` | By itself will show your current word count. |
 | `_time` | How long is remaining? |
 | `_leave` | Leave a sprint you have joined |
 | `_cancel` | Cancel the active sprint |
