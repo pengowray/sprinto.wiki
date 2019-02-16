@@ -1,3 +1,8 @@
+**Sorry. The ActiveSprinter role is a little bugged and periodically sprinters will stop being added or removed from the role. I've spent some time debugging this but it's still not 100%.**
+
+***
+
+
 These commands are available to guild administrators and members with "Manage Roles" or "Manage Server" permissions:
 
 | Command | Description |
