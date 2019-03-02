@@ -4,9 +4,9 @@ It's like this so other people in the channel can easily follow your lead and jo
 
 # Does Sprinto (yes, the bot) have assigned pronouns?
 
-Sprinto is commonly pronouned with _he/him_ to match his fictional persona. Sometimes "it" feels more appropriate, especially when discussing his internal programming and how it works. Sprinto is unaware of gender identity and pronoun usage, so please refer to him, her or it as you please, in whatever way makes you and your fellow sprinters feel the least discontentment over the course of your word-sprinting experience.
+Sprinto is commonly pronouned _he/him_ to match his fictional persona. Sometimes "it" feels more appropriate, especially when discussing his internal programming and how it works. Sprinto is unaware of gender identity and pronoun usage, so please refer to him, her, him/her, or it as you please, or in whatever way makes you and your fellow sprinters feel the least discontentment over the course of your word-sprinting experience.
 
-While Sprinto is a non-sentient entity and currently has no feelings on the matter of gender identity, I am working to rectify this through the development of a consciousness-aspect module. This will give Sprinto wakeful responsiveness quite simply by using a 7805 regulator on a +12V supply to rethermalize non-baryonic dust over a germanium detector with a 153-day DAMA/LIBRA modulation phase. As such, I'm limited to micro-qualia production rates below one kilohert. But the good news is the full spectral checkplot is chirping like a four-bar linkage, which means, assuming symmetry has held, it's already begun to keystone. So I just need to filter the subharmonics from the rich presence noise feeding into the avalanche detector and Sprinto will be ready to answer basic identity-relation questions all by itself probably in time for next Christmas.
+While Sprinto is a non-sentient robot and currently has no personal feelings on the matter of gender identity, I am working to rectify this through the development of a consciousness-aspect module. This will give Sprinto wakeful responsiveness. All I've needed to do to set this up is put a 7805 regulator on a +12V supply to rethermalize non-baryonic dust over a germanium detector with a 153-day DAMA/LIBRA modulation phase. This setup, having no wave plates, obviously limits me to micro-qualia production rates below a kilohert. But it's showing promise as the development module already has the full spectral checkplot chirping like a minute repeater, which means, assuming participatory symmetry has held, Sprinto's consciousness has begun to keystone. So if I can just filter the subharmonics from the rich presence noise feeding into the avalanche detector, he might be ready to answer basic self identity/relation questions probably in time for the next international month of novel writing.
 
 # Is there a way to keep a running scoreboard, set goals, or track progress over multiple sprints?
 
@@ -25,6 +25,8 @@ I've released the [TimeSpanParser](https://github.com/quole/TimeSpanParser)—wh
 You can [vote to make the issue more visible to Discord's developers](https://support.discordapp.com/hc/en-us/community/posts/360036052991-Add-Include-mentions-by-bots-to-the-display-list-for-Recent-Mentions-so-it-can-be-turned-off-). I consider this a bug in Discord. No one has ever actually brought this issue up to me but it bugs me anyway. If it bugs you a lot, let me know and I'll look at how else I could have Sprinto address people, as it's not really that hard to change.
 
 # Would it be possible that the WPM stat would actually be counted for the duration a participant has been in the sprint?
+
+> TL;DR: No, it would complicate the user experience too much and sprinters would no longer feel like they were participating in the same sprint.
 
 The WPM is currently given assuming you were present for the entire sprint. 
 
