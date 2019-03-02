@@ -1,4 +1,6 @@
-Commands available to Sprint MCs (including guild administrators). A Sprint MC is anyone with a role named "Sprint MC". Sprinto doesn't manage this role directly, so an admin will have to create it if you'd like Sprint MCs on your server.
+Commands available to Sprint MCs. Guild owners and administrators are automatically Sprint MCs. 
+
+Sprinto considers anyone who has a role named "Sprint MC" to be a Sprint MC. If you don't have this role set up on your server yet, you'll have to create it the usual way through Discord, as Sprinto doesn't create it automatically.
 
 More SprintMC commands may be added in future.
 
