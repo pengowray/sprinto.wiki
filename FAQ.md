@@ -18,7 +18,23 @@ C# (net core) using the Discord.Net package and MongoDB. In production he runs o
 
 # Is Sprinto's source code available?
 
-I've released the [TimeSpanParser](https://github.com/quole/TimeSpanParser)—which I wrote for Sprinto—under an MIT license. Sprinto's full source code has not yet been released. I plan to release it eventually though. If you have a wonderfully compelling reason for me to move that up the priority list and have me spend time getting it ready for public release, like if you're an experienced developer who wants to help, then please let me know.
+I've released the [TimeSpanParser](https://github.com/quole/TimeSpanParser)—which I wrote for Sprinto—under an open source license. Sprinto's full source code has not yet been released. I plan to release it eventually though. If you have a wonderfully compelling reason for me to move that up the priority list and have me spend time preparing it for public release, like if you're an experienced developer who wants to help, then please let me know.
+
+# Why does Sprinto spam my @ mentions list?
+
+You can [vote to make the issue more visible to Discord's developers](https://support.discordapp.com/hc/en-us/community/posts/360036052991-Add-Include-mentions-by-bots-to-the-display-list-for-Recent-Mentions-so-it-can-be-turned-off-). I consider this a bug in Discord. No one has ever actually brought this issue up to me but it bugs me anyway. If it bugs you a lot, let me know and I'll look at how else I could have Sprinto address people, as it's not really that hard to change.
+
+# Would it be possible that the WPM stat would actually be counted for the duration a participant has been in the sprint?
+
+The WPM is currently given assuming you were present for the entire sprint. 
+
+I've considered making it work as suggested, and it seems like it would make sense, especially for very long sprints, but it gets complicated and messy when you think it through. For example, what happens when someone forgets to join until later in a sprint? Or if a sprinter wants to leave half way and doesn't want the second half of the sprint counted? So Sprinto would need special commands for users to adjust how long they were present (and Sprinto would also have to teach sprinters how to use these commands) for a correct WPM. 
+
+It also means not everyone's WPM has the same basis, so it's less of a level playing field: it's harder to maintain a high WPM over a longer sprint.
+
+It also would make the scoreboard less intuitive to look at if it had more complex WPM calculations. To give the full information needed for the new WPMs to be easily understood, the scoreboard would need to also include the minutes and seconds each sprinter was joined for, or include both WPM calculations, but this becomes very messy, and the scoreboard would have to explain why it has two WPMs for each user and it would stop being fun any more.
+
+Perhaps in future, the duration-adjusted WPM could be told to participants each time they give a word count, and they could do this multiple times during the sprint. This could happen while leaving the full-sprint WPM on the scoreboard. This still seems to add more complication than it's worth though, but let me know if you'd really like to see this feature added.
 
 # Why did you create Sprinto?
 
