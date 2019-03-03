@@ -1,6 +1,6 @@
 Commands available to Sprint MCs. 
 
-Sprinto considers anyone who has a role named "Sprint MC" to be a Sprint MC. Guild owners and administrators automatically have Sprint MCs powers.
+Sprinto considers anyone who has a role named "Sprint MC" to be a Sprint MC. Guild owners and administrators automatically have Sprint MC powers.
 
 | Command | Description |
 | --- | --- |
