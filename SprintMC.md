@@ -13,7 +13,7 @@ Sprinto considers anyone who has a role named "Sprint MC" to be a Sprint MC. Gui
 
 More SprintMC commands may be added in future.
 
-== Sprint MC role set up ==
+## Sprint MC role set up
 
 Sprint MCs are optional, and not required to run a sprint. 
 
@@ -21,5 +21,5 @@ If you don't have this role set up on your server yet, you'll have to create it 
 
 Note the guild owner and administrators automatically have Sprint MC powers.
 
-== See also ==
+## See also
 * [[ActiveSprinter]] (another role used by Sprinto)
