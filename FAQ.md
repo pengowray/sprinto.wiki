@@ -20,11 +20,11 @@ C# (net core) using the Discord.Net package and MongoDB. In production he runs o
 
 I've released the [TimeSpanParser](https://github.com/quole/TimeSpanParser)—which I wrote for Sprinto—under an open source license. Sprinto's full source code has not yet been released. I plan to release it eventually though. If you have a wonderfully compelling reason for me to move that up the priority list and have me spend time preparing it for public release, like if you're an experienced developer who wants to help, then please let me know.
 
-# Why does Sprinto spam my @ mentions list?
+# How do I hide Sprinto from my @ mentions list?
 
 I consider this a bug in Discord. You can [vote to make the issue more visible to Discord's developers](https://support.discordapp.com/hc/en-us/community/posts/360036052991-Add-Include-mentions-by-bots-to-the-display-list-for-Recent-Mentions-so-it-can-be-turned-off-). 
 
-No one has ever actually brought this issue up to me but it bugs me anyway. If it bugs you a lot, let me know and I'll look at how else I could have Sprinto address people, as it's not really that hard to change, I just haven't found anything very obviously better than @ing them.
+Each time Sprinto responds to someone, it @mentions them so it's clear who the response is to. This can add up to a lot of mentions if you use Sprinto a lot, which can be an annoyance if you need to use the list of your past @ mentions. No one has ever actually brought this issue up to me but it bugs me anyway. If it bugs you a lot, let me know and I'll look at how else I could have Sprinto address people, as it's not really that hard to change, I just haven't found anything very obviously better than @ing people.
 
 # Would it be possible that the WPM stat would actually be counted for the duration a participant has been in the sprint?
 
