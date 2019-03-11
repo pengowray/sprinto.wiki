@@ -1,6 +1,6 @@
 # Sprinto! 
 
-Write with your friends! Run a sprint and compete with your writing group! Focus on your writing, share word counts, write the most you can!
+Write with your friends! Run a sprint and compete with your writing group! Focus on your writing, share word counts, write the most you can! [[Setup]] is easy.
 
 ## Popular and fun ways to start a sprint
 
