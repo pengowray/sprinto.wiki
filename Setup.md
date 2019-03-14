@@ -2,9 +2,9 @@
 
 **Steps:**
 
-1. **[Invite Sprinto](https://discordapp.com/oauth2/authorize?client_id=421646775749967872&scope=bot&permissions=268439808)** — Bring Sprinto to your Discord server, or pass this link to the server owner or someone who has permission to add bots. All requested permissions are optional but recommended. `*`
+1. **[Invite Sprinto](https://discordapp.com/oauth2/authorize?client_id=421646775749967872&scope=bot&permissions=268448000)** — Bring Sprinto to your Discord server, or pass this link to the server owner or someone who has permission to add bots. All requested permissions are optional (you can uncheck them all and still run sprints) but they are recommended for extra features (current and future). `*`
 
-2. That's it. You're ready to Sprint!
+2. That's it. You're ready to Sprint! Type `_sprint` in the channel you want to start a sprint.
 
 **But what else can I do as a server admin? (Optional steps)**
 
@@ -29,6 +29,3 @@
 ***
 
 `*`  _Alternative links: [The **Join** button on Sprinto's DiscordBots page](https://discordbots.org/bot/421646775749967872); or use Sprinto's `_invite`_ command. 
-
-`**` Footnote: Why "Read Message History"? The boring details you don't need to know. Under very special circumstances Sprinto may find "Read Message History" helpful, but feel free to turn it off if you're paranoid about bots. Sprinto will sometimes clean up its response after the user deletes their error-triggering command. To do this, Sprinto may sometimes need "Read Message History". It probably shouldn't need this permission to do that, but it does due to how the Discord.Net API is structured, requiring a message to be loaded before it can be deleted. It's a default permission anyway and Sprinto will operate just fine without it just the same, but congrats on reading this far.]
-
