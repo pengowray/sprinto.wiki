@@ -14,6 +14,10 @@ All the setup has required is for a [7805](https://en.wikipedia.org/wiki/78xx) r
 
 No, sorry. Keeping track of sprints is high on my to-do list and I'd like to add these sorts of features eventually.
 
+# How about back-to-back sprints? (also called chain wars or word crawls)
+
+Nope, sorry. Also high on the list. The best way to do it right now is to run two sprints in different channels and have the second one start when the first ends. Bit of a kludge though.
+
 # What is Sprinto written in?
 
 C# (net core) using the Discord.Net package and MongoDB. In production he runs on Linux; in testing, Windows.
