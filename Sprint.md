@@ -44,7 +44,9 @@ Convenient ways to start a sprint.
 | `quick` | `_sprint for 5m in 30s endtime 90s` |
 | `long` | `_sprint 30 in 30s to 5m` |
 | `marathon` | `_sprint for 60 in 30s to 15m endtime 10`|
+<!-- | `dreamily` | `_sprint for 10 in a bit` (in 3 to 8 mins) | -->
 <!-- | `just` | `_sprint now` | -->
+
 
 You can override any part of a preset. For example, `_sprint quick 10` will `_sprint for 10 minutes in 30 seconds endtime 90s`
 
