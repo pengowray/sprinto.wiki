@@ -6,7 +6,7 @@ Less useful commands
 
 | Command | Description |
 | --- | --- |
-| `@sprinto prefix` | Show Sprinto's prefix on your server. Defaults to `_` Currently can only be changed by request (on the support server). |
+| `@sprinto prefix` | Show Sprinto's prefix on your server. Defaults to `_` Currently can only be changed by request (Join the support server). |
 | `_parse [time]` | Test Sprinto's time parser. e.g. `_parse 1 day 3,000,000 seconds` — see [TimeSpanParser](https://github.com/quole/TimeSpanParser) for more. |
 | `_invite` | Create an invite link to take Sprinto to another server. Also gives a link to the support server. (Both links are in the footer of this wiki) |
 | `_sprintmc` | Just tells you about the [[SprintMC]] role, and provides help to set it up. |
