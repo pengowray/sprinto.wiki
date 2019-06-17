@@ -2,7 +2,7 @@
 
 `_sprint <duration> <when> <preset> <other>`
 
-You can include one `<duration>`, one `<when>`, one `<preset>`, and any number of `<other>` parameters. They can be in any order.
+You can include one `<duration>`, one `<when>`, one `<preset>`, and any number of `<other>` parameters. They can be in any order. Everything is optional.
 
 ## Duration (how long?)
 
