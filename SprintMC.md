@@ -1,17 +1,20 @@
 Commands available to Sprint MCs. 
 
-Sprinto considers anyone who has a role named "Sprint MC" to be a Sprint MC. Guild owners and administrators automatically have Sprint MC powers.
+Sprinto considers anyone who has a role named "Sprint MC" to be a Sprint MC. The guild owner and administrators automatically have _Sprint MC_ powers.
 
 | Command | Description |
 | --- | --- |
 | `_cancel please` | Forces a running sprint to end, regardless of how many sprinters have joined. |
 | `_sprint lock` | Begins a sprint which cannot be cancelled except by a Sprint MC. See [[Sprint]] for the other parameters you can add to a `_sprint` |
-| `_sprint please` | SprintMCs who add "please" to a sprint command can set it to run for longer, and have increased "ready" time before it starts. |
+| `_sprint please` | SprintMCs who add "please" to a sprint command can set it to run for longer, or have increased "ready" time before it starts. |
 | `_nudge please` | Moves the sprint on to the next stage immediately, typically only used for testing or debugging purposes. |
 | `_forgetuser <user>` | Stops a user getting pinged at the start of sprints, like if they had typed `_forgetme` themself. Replace `<user>` with the name of a Discord user. |
 | `_pinguser <user> <number>` | Turn pings on for a user, like if they typed `_pingme`. Replace `<number>` with the number of sprints. Default is 3. For "never" use 0. (There is no `_always <user>` as yet, but you can use a large number) |
 
-More SprintMC commands may be added in future.
+Notes:
+* "Please" is used with some commands without needing Sprint MC power, for example to set your word count to a negative number.
+* Instead of "please" you can also use "pls", "thanks" or "merci"
+* More SprintMC commands may be added in future.
 
 ## Sprint MC role set up
 
