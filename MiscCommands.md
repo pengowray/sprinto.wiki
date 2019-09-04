@@ -25,4 +25,5 @@ See [[Home]] for Sprinto's main commands.
 | `_rejoin` | Rejoin a sprint you left with `_leave`, restoring your previous word count. |
 | `_status` | Check your word count, time remaining and number of active sprinters. Will give your `_pingstatus` if no sprint is running |
 | `_close` `_stop` `_end` | Each will tell you to use `_cancel` instead |
+| `_wc_undo` / `_wc_redo` | undo or redo your last `_wc`, `_join` or other command which changed your word count or sprint status. |
 <!-- | `_wc reset`| Same as `_wc 0 new` | -->
