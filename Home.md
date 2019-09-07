@@ -31,6 +31,7 @@ Join once a sprint is started.
 | --- | --- |
 | `_join` | Join the active sprint (with no starting words). Note: You must join your own sprint too. |
 | `_join 10000` | Join with 10,000 words (This is the word count of the document you're working on) |
+| `_join same` | Join with your last word count (e.g. from your previous sprint) |
 
 ## Some different ways to declare or update your word count
 | Command | Description |
