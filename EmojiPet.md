@@ -6,7 +6,8 @@ Your emoji pet will keep you company on sprints and stop you coming last :)
 
 | Command | Description |
 | --- | --- |
-| `_pet info` | Show info about your pet. (emoji, name, is sleeping?) |
+| `_pet info` | Show info about your pet. |
+| `_pet pet` | Pet your pet (will also show if your pet is sleeping) |
 | `_pet wake` | Wake up you pet so they'll run with you in sprints |
 | `_pet sleep` | Hide your pet so they won't run in sprints |
 | `_pet random` | Assigns you a new pet with a random name and emoji |
