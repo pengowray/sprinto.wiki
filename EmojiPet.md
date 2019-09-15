@@ -2,7 +2,7 @@
 
 Your very own emoji pet is available as a reward to [Sprinto Patreons](https://www.patreon.com/pengowray).
 
-Your emoji pet will keep you company on sprints and stop you coming last :)
+Your emoji pet will keep you company on sprints and stop you from ever coming last :)
 
 | Command | Description |
 | --- | --- |
