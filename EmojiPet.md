@@ -1,0 +1,16 @@
+# Emoji Pet
+
+Your very own emoji pet is available as a reward to [Sprinto Patreons](https://www.patreon.com/pengowray).
+
+Your emoji pet will keep you company on sprints and stop you coming last :)
+
+| Command | Description |
+| --- | --- |
+| `_pet info` | Show info about your pet. (emoji, name, is sleeping?) |
+| `_pet wake` | Wake up you pet so they'll run with you in sprints |
+| `_pet sleep` | Hide your pet so they won't run in sprints |
+| `_pet random` | Assigns you a new pet with a random name and emoji |
+| `_pet random name` | Gives your pet a new, random name |
+| `_pet random emoji` | Gives your pet a new, random appearance |
+| `_pet name <name>` | Set your pet's name to `<name>` |
+
