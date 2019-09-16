@@ -6,6 +6,10 @@ Your very own emoji pet is available as a reward to [Sprinto Patreons](https://w
 
 Your emoji pet will keep you company on sprints and stop you from ever coming last :)
 
+If you want to choose a specific emoji just let me (Pengo Wray) know.
+
+If you're a Patreon with an emoji pet reward and aren't seeing your emoji pet, please make sure you've joined Sprinto Planet (the support Discord) and your emoji pet should automatically appear.
+
 | Command | Description |
 | --- | --- |
 | `_pet info` | Show info about your pet. |
