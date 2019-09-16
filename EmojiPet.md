@@ -21,4 +21,4 @@ If you want to choose a specific emoji just let me (Pengo Wray) know.
 
 ## Support
 
-If you're a Patreon with an emoji pet reward and aren't seeing your emoji pet, please make sure you've joined Sprinto Planet (the support Discord) and you've linked your Discord and Patreon accounts. Your emoji pet should automatically appear. Let me know if you have any issues.
+If you're a Patreon with an emoji pet reward and aren't seeing your emoji pet, please make sure you've joined Sprinto Planet (the support Discord) and you've linked your Discord and Patreon accounts. Your emoji pet will automatically appear. Let me know if you have any issues.
