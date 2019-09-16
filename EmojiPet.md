@@ -1,5 +1,7 @@
 # Emoji Pet
 
+![Emoji Pet demo](https://cdn.discordapp.com/attachments/622903029330346006/622989709626441730/unknown.png)
+
 Your very own emoji pet is available as a reward to [Sprinto Patreons](https://www.patreon.com/pengowray).
 
 Your emoji pet will keep you company on sprints and stop you from ever coming last :)
