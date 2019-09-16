@@ -8,7 +8,7 @@ Your emoji pet will keep you company on sprints and stop you from ever coming la
 
 If you want to choose a specific emoji just let me (Pengo Wray) know.
 
-If you're a Patreon with an emoji pet reward and aren't seeing your emoji pet, please make sure you've joined Sprinto Planet (the support Discord) and your emoji pet should automatically appear.
+If you're a Patreon with an emoji pet reward and aren't seeing your emoji pet, please make sure you've joined Sprinto Planet (the support Discord) and you've linked your Discord and Patreon accounts. Your emoji pet should automatically appear. Let me know if you have any issues.
 
 | Command | Description |
 | --- | --- |
