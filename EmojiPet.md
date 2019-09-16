@@ -2,13 +2,9 @@
 
 ![Emoji Pet demo](https://cdn.discordapp.com/attachments/622903029330346006/622989709626441730/unknown.png)
 
-Your very own emoji pet is available as a reward to [Sprinto Patreons](https://www.patreon.com/pengowray).
+Your very own emoji pet is available as a reward to "Emoji Pet" tier [Sprinto Patreons](https://www.patreon.com/pengowray).
 
 Your emoji pet will keep you company on sprints and stop you from ever coming last :)
-
-If you want to choose a specific emoji just let me (Pengo Wray) know.
-
-If you're a Patreon with an emoji pet reward and aren't seeing your emoji pet, please make sure you've joined Sprinto Planet (the support Discord) and you've linked your Discord and Patreon accounts. Your emoji pet should automatically appear. Let me know if you have any issues.
 
 | Command | Description |
 | --- | --- |
@@ -21,3 +17,8 @@ If you're a Patreon with an emoji pet reward and aren't seeing your emoji pet, p
 | `_pet random emoji` | Gives your pet a new, random appearance |
 | `_pet name <name>` | Set your pet's name to `<name>` |
 
+If you want to choose a specific emoji just let me (Pengo Wray) know.
+
+## Support
+
+If you're a Patreon with an emoji pet reward and aren't seeing your emoji pet, please make sure you've joined Sprinto Planet (the support Discord) and you've linked your Discord and Patreon accounts. Your emoji pet should automatically appear. Let me know if you have any issues.
