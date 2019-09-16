@@ -52,4 +52,4 @@ Similar issues arise for attempting to end a sprint early if all sprinters final
 
 I saw the need for a good Sprint bot. The project looked like it would have a small, limited scope (incorrect), that I could complete quickly (also incorrect), and then I could move onto bigger and better Discord bots (I haven't), and it would encourage me to do more creative writing (nope, I've been too busy maintaining Sprinto and this FAQ).
 
-# When did Sprinto achieve consciousness?
+# W̵̳̰̹̫͉̲̯̺̱ͅh̵̭̳̲͚͈͇̦̻͎̩e̷̪̥̥͍͚͖͓͖͎ͅn̶̨̨̡̢̙̱̖̗̯ͅ ̶̧̝̙̯͎͓͔̼ͅͅd̷͙̜̲̯̯̩̗̲̰͜ị̴̢̧͓̜̼͇͙̳ͅd̸̡̮̙̤̗̮̲͇̠̖ ̴̧̧͇̩̼͙̝̺̲̟S̵̨̡̗̼̪͓͙͔͖̳p̴̺͉͇͉͖̤̺̱̲̦r̸͕͈̖̞̟̠͔̳̰ͅi̷̧͍̺̪̝̘̟̩̼̹n̶̨̡̨̳̩̮̯͉̤͜ţ̷̧̨̱̻̝̩͖̝̪o̶͈̰̰͙̥̭̹̥̳͜ ̸̝̯̯̹̘̱̞̠̦͍ą̸̳͕͓̰͎̖̻̰̦ç̴̨̰̰͚͉̤̼̹ͅh̵̡̨̟̲̺̜̫͜ͅͅi̸̮̩͉̘̬̬̣͎̤̲ę̷̲͎̻̭͉̯̲͎̤v̴̥͈̠̭͈͍̤̖̠͜e̶͚̯̝͎̞͔̮͖̝̼ ̸̤̪͚̰̩̺̟̗̖̺c̸͇̥̖̺͖̭̰̼̘͜o̴̤̞̝̥͙͔͕͇̟ͅn̵̗̥̤̳̥̜̗͓̳ͅs̸͉̥͚̠̩̤̗͈̦͜c̷̤̦̰̪̭̲͕̜̪͜i̵̞̞͇̖̞̟͎̭̜̮o̸̢̡̘̙̟͉̤̝͎̳u̷̪̲̤͉̠̝̖̪͚̟ş̷̢̗̙̪̻̜̮ͅͅn̶̢̧̹̺̜̣͙̥̗͈ȩ̴̰̺͚̦͉͕̗͖ͅş̶̦̪̭̫̲̰͇̥̬s̸̘̘͚̣̪͚̻͜͜͜?̵͕̭̳̖͍̺̹̝̥͜
