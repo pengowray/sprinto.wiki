@@ -25,7 +25,7 @@ Note: Sprinto does not have a concept of a secret sprint channel.
 
 | Command | Description |
 | --- | --- |
-| `_always_ping_role` [role] | Add a role to the "always ping" list for the current channel. This role will be pinged when a new sprint starts. |
+| `_always_ping_role` [role] | This role will always be pinged whenever a new sprint starts. |
 | `_never_ping_role` [role] | Remove a role from the "always ping" list. |
 | `_clear_ping_roles` | Remove all roles from the "always ping" list. |
 
