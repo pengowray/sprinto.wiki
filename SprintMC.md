@@ -1,4 +1,4 @@
-Commands available to Sprint MCs. 
+Commands available to guild owners, administrators and Sprint MCs. 
 
 Sprinto considers anyone who has a role named "Sprint MC" to be a Sprint MC. The guild owner and administrators automatically have _Sprint MC_ powers even without having the Sprint MC role.
 
