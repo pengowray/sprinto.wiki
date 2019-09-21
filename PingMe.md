@@ -18,6 +18,13 @@ Use `_pingme` to be mentioned when the next sprint starts even if you haven't sp
 * (TODO) guild or channel default number of pings
 * (TODO) time-based, e.g. `_pingme for 15 hrs` or `_forgetme for 8 hrs` 
 
+## Sprint MC only commands
+
+| Command | Description |
+| --- | --- |
+| `_forgetuser <user>` | Stops a user getting pinged at the start of sprints, like if they had typed `_forgetme` themself. Replace `<user>` with the name of a Discord user. |
+| `_pinguser <user> <number>` | Turn pings on for a user, like if they typed `_pingme`. Replace `<number>` with the number of sprints. Default is 3. For "never" use 0. For always, use 1000. |
+
 ## Ping
 
 | Command | Description |
