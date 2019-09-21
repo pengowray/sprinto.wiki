@@ -24,9 +24,10 @@ Use `_pingme` to be mentioned when the next sprint starts even if you haven't sp
 | --- | --- |
 | `_forgetuser <user>` | Stops a user getting pinged at the start of sprints, like if they had typed `_forgetme` themself. Replace `<user>` with the name of a Discord user. |
 | `_pinguser <user> <number>` | Turn pings on for a user, like if they typed `_pingme`. Replace `<number>` with the number of sprints. Default is 3. For "never" use 0. For always, use 1000. |
+| `_always_ping_role <role>` | See: [SprintMC: Always ping a role at sprint start](SprintMC#always-ping-a-role-at-sprint-start) |
 
 ## Ping
 
 | Command | Description |
 | --- | --- |
-| `_ping` | Check Sprinto's latency |
+| `_ping` | Check Sprinto's latency (nothing to do with sprints or mentions) |
