@@ -2,6 +2,24 @@ Commands available to Sprint MCs.
 
 Sprinto considers anyone who has a role named "Sprint MC" to be a Sprint MC. The guild owner and administrators automatically have _Sprint MC_ powers even without having the Sprint MC role.
 
+## Notes about Sprint MC commands
+
+* "Please" is required for many Sprint MC commands. It's also used with some commands without needing Sprint MC power, for example to set your word count to a negative number.
+* Instead of "please" you can also use "pls", "thanks" or "merci"
+* More SprintMC commands may be added in future.
+
+## Sprint MC role set up
+
+Sprint MCs are optional, and not required to run a sprint. 
+
+If you don't have this role set up on your server yet, you'll have to create it the usual way through Discord. Sprinto doesn't create the role automatically. The role may be named any of the following, with any capitalization: "SprintMC", "SprintMCs", "Sprint MC", "Sprint MCs". 
+
+Note the guild owner and administrators automatically have Sprint MC powers.
+
+# Sprint MC commands
+
+## General
+
 | Command | Description |
 | --- | --- |
 | `_cancel please` | Forces a running sprint to end, regardless of how many sprinters have joined. |
@@ -19,29 +37,19 @@ Sprinto considers anyone who has a role named "Sprint MC" to be a Sprint MC. The
 | `_unset_sprinting_channel_here`| Remove a channel from the whitelist. If none are left on the whitelist, sprinting is not restricted to any channel. |
 |`_reset_sprinting_channels` | Clear and stop using a whitelist, not restricting sprints from being run anywhere (resetting to the default state) |
 
-Note: Sprinto does not have a concept of a secret sprint channel.
+Note: Sprinto does not have a concept of secret or hidden channels. Sprinto will attempt to point users to a sprint room even if they don't have permission to see or use it.
 
 ## Always ping a role
+
+If members of your Discord server can self assign roles (with another bot), then you may have a role named "@Sprinters" and want Sprinto to always mention (ping) those users when a new Sprint starts. You can do that with: `_always_ping_role Sprinters`
+
+This is only for mentions (pinging) at the start of sprints. Using these commands will not cause Sprinto to assign anyone to the roles.
 
 | Command | Description |
 | --- | --- |
 | `_always_ping_role` [role] | This role will always be pinged whenever a new sprint starts. |
 | `_never_ping_role` [role] | Remove a role from the "always ping" list. |
 | `_clear_ping_roles` | Remove all roles from the "always ping" list. |
-
-## Notes
-
-* "Please" is required for many Sprint MC commands. It's also used with some commands without needing Sprint MC power, for example to set your word count to a negative number.
-* Instead of "please" you can also use "pls", "thanks" or "merci"
-* More SprintMC commands may be added in future.
-
-## Sprint MC role set up
-
-Sprint MCs are optional, and not required to run a sprint. 
-
-If you don't have this role set up on your server yet, you'll have to create it the usual way through Discord. Sprinto doesn't create the role automatically. The role may be named any of the following, with any capitalization: "SprintMC", "SprintMCs", "Sprint MC", "Sprint MCs". 
-
-Note the guild owner and administrators automatically have Sprint MC powers.
 
 ## See also
 * [[ActiveSprinter]] (another role used by Sprinto)
