@@ -44,8 +44,9 @@ Note: Sprinto does not have a concept of secret or hidden channels. Sprinto will
 If members of your Discord server can self assign roles (for example via another bot), then you may have a role named "@Sprinters" and want Sprinto to always mention (ping) those users when a new Sprint starts. You can do that with: `_always_ping_role Sprinters`
 
 Notes: 
-* This is only for mentions (pings) at the start of sprints. Using these commands will not cause Sprinto to assign anyone to the roles.
-* Sprinto will still track recent sprinters and ping them (as well as the roles). If sprinters want to be always pinged they can also use `_pingme always` (or just `_always`) to be specifically pinged at the start of sprints.
+* These settings are per channel: if you want a role pinged in multiple sprint channels then run `_always_ping_role role` in each. Multiple roles and different combinations of roles can be used in each channel.
+* These commands are only for mentions (pings) at the start of sprints. These commands will not cause Sprinto to assign anyone to the roles.
+* Sprinto will still track recent sprinters and ping them (as well as the roles you choose). If sprinters want to always be pinged they can also use `_pingme always` (or just `_always`) to be specifically pinged at the start of sprints.
 
 | Command | Description |
 | --- | --- |
