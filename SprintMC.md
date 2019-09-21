@@ -12,7 +12,7 @@ Sprinto considers anyone who has a role named "Sprint MC" to be a Sprint MC. The
 
 Sprint MCs are optional, and not required to run a sprint. 
 
-If you don't have this role set up on your server yet, you'll have to create it the usual way through Discord. Sprinto doesn't create the role automatically. The role may be named any of the following, with any capitalization: "SprintMC", "SprintMCs", "Sprint MC", "Sprint MCs". 
+If you don't have this role set up on your server yet, you'll have to create it manually through Discord, the same way as creating any other role. Sprinto doesn't create the role automatically. The role may be named any of the following, with any capitalization: "SprintMC", "SprintMCs", "Sprint MC", "Sprint MCs". 
 
 Note the guild owner and administrators automatically have Sprint MC powers.
 
@@ -39,11 +39,13 @@ Note the guild owner and administrators automatically have Sprint MC powers.
 
 Note: Sprinto does not have a concept of secret or hidden channels. Sprinto will attempt to point users to a sprint room even if they don't have permission to see or use it.
 
-## Always ping a role
+## Always ping a role at sprint start
 
-If members of your Discord server can self assign roles (with another bot), then you may have a role named "@Sprinters" and want Sprinto to always mention (ping) those users when a new Sprint starts. You can do that with: `_always_ping_role Sprinters`
+If members of your Discord server can self assign roles (for example via another bot), then you may have a role named "@Sprinters" and want Sprinto to always mention (ping) those users when a new Sprint starts. You can do that with: `_always_ping_role Sprinters`
 
-This is only for mentions (pinging) at the start of sprints. Using these commands will not cause Sprinto to assign anyone to the roles.
+Notes: 
+* This is only for mentions (pings) at the start of sprints. Using these commands will not cause Sprinto to assign anyone to the roles.
+* Sprinto will still track recent sprinters and ping them (as well as the roles). If sprinters want to be always pinged they can also use `_pingme always` (or just `_always`) to be specifically pinged at the start of sprints.
 
 | Command | Description |
 | --- | --- |
