@@ -49,6 +49,8 @@ If members of your Discord server can self assign roles (for example via another
 | `_never_ping_role <role>` | Remove `<role>` from the "always ping" list. |
 | `_clear_ping_roles` | Remove all roles from the "always ping" list. |
 
+* Note: Use `_sprint noping` to start a sprint without pinging any roles or user.
+
 Notes:
 * These settings are per channel: if you want a role pinged in multiple sprint channels then run `_always_ping_role role` in each. Multiple roles and different combinations of roles can be used in each channel.
 * These commands are only for mentions (pings) at the start of sprints. These commands will not cause Sprinto to assign anyone to the roles.
