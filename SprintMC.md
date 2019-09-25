@@ -57,13 +57,18 @@ Notes:
 
 # Voice
 
-Sprinto Voice is currently in beta. These commands may not be available on your server yet.
+Sprinto Voice is currently in beta. These commands may not be available on your server yet. 
+
+Sprinto will automatically join the first voice channel it finds with "sprint" in the name (e.g. "🔊 Sprinting talk"). You can set it manually with `_set_voice_home_here`, or disable Sprinto using voice with `_voice_home_off`. If Sprinto's previous voice channel is removed you may have to use `_reset_voice_home` to find another one.
+
+Note again, this feature isn't yet widely enabled. Request it on Sprinto Planet.
 
 | Command | Description |
 | --- | --- |
-| `_set_voice_home_here` | Before entering this, join a voice channel first. This sets Sprinto's voice channel (server-wide setting) |
+| `_set_voice_home_here` | Join a voice channel first, then enter `_set_voice_home_here`. This sets Sprinto's voice channel (server-wide setting) |
 | `_reset_voice_home` | Set Sprint's voice channel to the default (i.e. any voice channel with "sprint" in the name) |
-| `_voice_home_off` | Stop Sprinto joining voice channels on your Discord server |
+| `_voice_home_on` | Allow Sprinto to join voice channels on your Discord server (defaults to on) | 
+| `_voice_home_off` | Stop Sprinto joining voice channels |
 
 ## See also
 * [[ActiveSprinter]] (another role used by Sprinto)
