@@ -61,9 +61,9 @@ Sprinto Voice is currently in beta. These commands may not be available on your 
 
 | Command | Description |
 | --- | --- |
-| `_set_voice_home_here` | Set Sprinto's voice channel (server-wide, i.e. same for all sprint channels) |
-| `_reset_voice_home_here` | Set Sprint's voice channel to the default (i.e. any channel with "sprint" in the name) |
-| `_voice_home_off` | Set Sprint's voice channel to the default (i.e. any channel with "sprint" in the name) |
+| `_set_voice_home_here` | Before entering this, join a voice channel first. This sets Sprinto's voice channel (server-wide setting) |
+| `_reset_voice_home` | Set Sprint's voice channel to the default (i.e. any voice channel with "sprint" in the name) |
+| `_voice_home_off` | Stop Sprinto joining voice channels on your Discord server |
 
 ## See also
 * [[ActiveSprinter]] (another role used by Sprinto)
