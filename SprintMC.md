@@ -55,5 +55,15 @@ Notes:
 * Sprinto will still track recent sprinters and ping them (as well as the roles you choose). If sprinters want to always be pinged they can also use `_always` to be specifically pinged at the start of sprints.
 * Use `_sprint noping` to start a sprint without pinging any roles or user.
 
+# Voice
+
+Sprinto Voice is currently in beta. These commands may not be available on your server yet.
+
+| Command | Description |
+| --- | --- |
+| `_set_voice_home_here` | Set Sprinto's voice channel (server-wide, i.e. same for all sprint channels) |
+| `_reset_voice_home_here` | Set Sprint's voice channel to the default (i.e. any channel with "sprint" in the name) |
+| `_voice_home_off` | Set Sprint's voice channel to the default (i.e. any channel with "sprint" in the name) |
+
 ## See also
 * [[ActiveSprinter]] (another role used by Sprinto)
