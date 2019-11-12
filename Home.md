@@ -1,3 +1,17 @@
+# [2019-11-12] Notice: Sprinto is down! :( 
+
+ - Sprinto has reached the server limit and can no longer connect to Discord
+
+ - Never fear! For now you can add Sprinto's clone, Secret Sprinto! You can use him until the proper Sprinto comes back!
+
+https://discordapp.com/oauth2/authorize?client_id=643661105536958483&scope=bot&permissions=268448000
+
+ - For a proper fix, I need to implement sharding so Discord will allow him to connect again. I'm not sure how long that might take. It might be a while.
+
+ - Separately but related, Sprinto is also reaching the capacity of the server he's running on, and splitting him over two servers will be a fairly major undertaking.
+
+Very sorry! I should have seen it coming but I didn't realize Discord had a hard limit like this. Thanks everyone for your patience and support. Thanks especially to my patreon supporters! It takes a lot more effort to keep a glorified egg timer maintained and running than I could have ever anticipated
+
 # Sprinto! 
 
 Write with your friends! Run a sprint and compete with your writing group! Focus on your writing, share word counts, write the most you can! [[Setup]] is easy.
