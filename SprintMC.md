@@ -70,5 +70,13 @@ Note again, this feature isn't yet widely enabled. Request it on Sprinto Planet.
 | `_voice_home_on` | Allow Sprinto to join voice channels on your Discord server (defaults to on) | 
 | `_voice_home_off` | Stop Sprinto joining voice channels |
 
+## Channel settings
+(more help soon)
+
+`_setShowPatreonRequests: Default (On)`
+`_setShowQuotes: Default (On)`
+`_setShowPS: Default (On)`
+`_setAutoPings: Default (On: 3 pings)`
+
 ## See also
 * [[ActiveSprinter]] (another role used by Sprinto)
