@@ -73,10 +73,13 @@ Note again, this feature isn't yet widely enabled. Request it on Sprinto Planet.
 ## Channel settings
 (more help soon)
 
-`_setShowPatreonRequests: Default (On)`
-`_setShowQuotes: Default (On)`
-`_setShowPS: Default (On)`
-`_setAutoPings: Default (On: 3 pings)`
+| Command | Description |
+| --- | --- |
+| `_settings` | Display values of channel settings. |
+| `_setShowPatreonRequests off` / `on` | Show / don't show requests for Patreon at the end of sprints. |
+| `_setShowQuotes off` / `on` | Quotes at the ends of sprints. Quotes are meant to be thought provoking and inspiring. If you find ones that are instead overly prescriptive (about grammar or what a writer "is"), or otherwise problematic, please report them by leaving `_feedback`. |
+| `_setShowPS off` / `on` | Turn off everything at the end of sprints |
+| `_setAutoPings off` / `on` | If off, users will not be added to the list of users be pinged at the start of future sprints. Users can still manually use `_remindme` or `_always`. The `_always_ping_role` setting will still be respected, so if you have a @sprinter role which users can add themselves to, then they can use that instead if you have turned `_setAutoPings off`. |
 
 ## See also
 * [[ActiveSprinter]] (another role used by Sprinto)
