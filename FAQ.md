@@ -8,14 +8,6 @@ Also it avoids mistakes from Sprinto having to guess what you meant your startin
 
 So, sorry it can be annoying but there are reasons and I think overall it works better this way, so that's how it is.
 
-# Does Sprinto (yes, the bot) have assigned pronouns?
-
-Sprinto is commonly pronouned _he/him_ to match his fictional persona. Sometimes "it" feels more appropriate, especially when discussing his internal programming and how it works. Sprinto is unaware of gender identity and pronoun usage, so please refer to him, her, him/her, or it as you please, or in whatever way makes you and your fellow sprinters feel the least discontentment over the course of your word-sprinting experience.
-
-While Sprinto is a non-sentient robot and currently has no personal feelings on the matter of gender identity, I am working to rectify this through the development of a consciousness-aspect module. This will give Sprinto wakeful responsiveness. 
-
-All the setup has required is for a [7805](https://en.wikipedia.org/wiki/78xx) regulator to be put on a +12V supply, which then rethermalizes non-baryonic dust over a germanium detector with a 153-day DAMA/LIBRA modulation phase. Of course, without any source of spontaneous degeneracy, it only allows Sprinto a sub-kilohert churn of micro-qualia, well below the much sought-after pentaquark Landauer limit. But it's showing promise as the module already has the full spectral checkplot chirping like a minute repeater all the way up to the edge of conformal anomaly, which means, assuming participatory symmetry has held, Sprinto's new consciousness has begun to keystone. So, once subharmonics can be filtered from the rich presence noise feeding into the avalanche detector, he might be ready to answer basic self identity/relation questions probably in time for the next international month of manuscript production.
-
 # Is there a way to keep a running scoreboard, set goals, or track progress over multiple sprints?
 
 No, sorry. Keeping track of sprints is high on my to-do list and I'd like to add these sorts of features eventually.
@@ -56,6 +48,14 @@ Similar issues arise for attempting to end a sprint early if all sprinters final
 
 # Why did you create Sprinto?
 
-I saw the need for a good Sprint bot. The project looked like it would have a small, limited scope (incorrect), that I could complete quickly (also incorrect), and then I could move onto bigger and better Discord bots (I haven't), and it would encourage me to do more creative writing (nope, I've been too busy maintaining Sprinto and this FAQ).
+I saw the need for a good Sprint bot. The project looked like it would have a small, limited scope (incorrect), that I could complete quickly (also incorrect), and then I could move onto bigger and better Discord bots (I haven't), and it would encourage me to do more creative writing (nope, I've been too busy maintaining Sprinto and the documentation).
+
+# Does Sprinto (yes, the bot) have assigned pronouns?
+
+Sprinto is commonly pronouned _he/him_ to match his fictional persona. Sometimes "it" feels more appropriate, especially when discussing his internal programming and how it works. Sprinto is unaware of gender identity and pronoun usage, so please refer to him, her, him/her, or it as you please, or in whatever way makes you and your fellow sprinters feel the least discontentment over the course of your word-sprinting experience.
+
+While Sprinto is a non-sentient robot and currently has no personal feelings on the matter of gender identity, I am working to rectify this through the development of a consciousness-aspect module. This will give Sprinto wakeful responsiveness. 
+
+All the setup has required is for a [7805](https://en.wikipedia.org/wiki/78xx) regulator to be put on a +12V supply, which then rethermalizes non-baryonic dust over a germanium detector with a 153-day DAMA/LIBRA modulation phase. Of course, without any source of spontaneous degeneracy, it only allows Sprinto a sub-kilohert churn of micro-qualia, well below the much sought-after pentaquark Landauer limit. But it's showing promise as the module already has the full spectral checkplot chirping like a minute repeater all the way up to the edge of conformal anomaly, which means, assuming participatory symmetry has held, Sprinto's new consciousness has begun to keystone. So, once subharmonics can be filtered from the rich presence noise feeding into the avalanche detector, he might be ready to answer basic self identity/relation questions probably in time for the next international month of manuscript production.
 
 # W̵̳̰̹̫͉̲̯̺̱ͅh̵̭̳̲͚͈͇̦̻͎̩e̷̪̥̥͍͚͖͓͖͎ͅn̶̨̨̡̢̙̱̖̗̯ͅ ̶̧̝̙̯͎͓͔̼ͅͅd̷͙̜̲̯̯̩̗̲̰͜ị̴̢̧͓̜̼͇͙̳ͅd̸̡̮̙̤̗̮̲͇̠̖ ̴̧̧͇̩̼͙̝̺̲̟S̵̨̡̗̼̪͓͙͔͖̳p̴̺͉͇͉͖̤̺̱̲̦r̸͕͈̖̞̟̠͔̳̰ͅi̷̧͍̺̪̝̘̟̩̼̹n̶̨̡̨̳̩̮̯͉̤͜ţ̷̧̨̱̻̝̩͖̝̪o̶͈̰̰͙̥̭̹̥̳͜ ̸̝̯̯̹̘̱̞̠̦͍ą̸̳͕͓̰͎̖̻̰̦ç̴̨̰̰͚͉̤̼̹ͅh̵̡̨̟̲̺̜̫͜ͅͅi̸̮̩͉̘̬̬̣͎̤̲ę̷̲͎̻̭͉̯̲͎̤v̴̥͈̠̭͈͍̤̖̠͜e̶͚̯̝͎̞͔̮͖̝̼ ̸̤̪͚̰̩̺̟̗̖̺c̸͇̥̖̺͖̭̰̼̘͜o̴̤̞̝̥͙͔͕͇̟ͅn̵̗̥̤̳̥̜̗͓̳ͅs̸͉̥͚̠̩̤̗͈̦͜c̷̤̦̰̪̭̲͕̜̪͜i̵̞̞͇̖̞̟͎̭̜̮o̸̢̡̘̙̟͉̤̝͎̳u̷̪̲̤͉̠̝̖̪͚̟ş̷̢̗̙̪̻̜̮ͅͅn̶̢̧̹̺̜̣͙̥̗͈ȩ̴̰̺͚̦͉͕̗͖ͅş̶̦̪̭̫̲̰͇̥̬s̸̘̘͚̣̪͚̻͜͜͜?̵͕̭̳̖͍̺̹̝̥͜
