@@ -2,6 +2,8 @@
 
 It's like this so other people in the channel can easily follow your lead and join too without having to look up documentation on how to do it. Unfortunately if you're running sprints by yourself this gives you an extra step, but overall it works better this way, so that's how it is.
 
+Also it avoids mistakes from Sprinto having to guess what you meant your starting word count to be.
+
 # Does Sprinto (yes, the bot) have assigned pronouns?
 
 Sprinto is commonly pronouned _he/him_ to match his fictional persona. Sometimes "it" feels more appropriate, especially when discussing his internal programming and how it works. Sprinto is unaware of gender identity and pronoun usage, so please refer to him, her, him/her, or it as you please, or in whatever way makes you and your fellow sprinters feel the least discontentment over the course of your word-sprinting experience.
