@@ -71,15 +71,14 @@ Note again, this feature isn't yet widely enabled. Request it on Sprinto Planet.
 | `_voice_home_off` | Stop Sprinto joining voice channels |
 
 ## Channel settings
-(more help soon)
 
 | Command | Description |
 | --- | --- |
 | `_settings` | Display values of channel settings. |
-| `_setShowPatreonRequests off` / `on` | Show / don't show requests for Patreon at the end of sprints. |
-| `_setShowQuotes off` / `on` | Quotes at the ends of sprints. Quotes are meant to be thought provoking and inspiring. If you find ones that are instead overly prescriptive (about grammar or what a writer "is"), or otherwise problematic, please report them by leaving `_feedback`. |
-| `_setShowPS off` / `on` | Turn off everything at the end of sprints |
-| `_setAutoPings off` / `on` | If off, users will not be added to the list of users be pinged at the start of future sprints. Users can still manually use `_remindme` or `_always`. The `_always_ping_role` setting will still be respected, so if you have a @sprinter role which users can add themselves to, then they can use that instead if you have turned `_setAutoPings off`. |
+| `_setShowPatreonRequests off` / `on` | Show / don't show requests to join Sprinto's Patreon at the end of sprints. You can also use the `_patreon` command for a link. |
+| `_setShowQuotes off` / `on` | Hide or show quotes at the end of sprints. Quotes are meant to be thought provoking and inspiring. If you find ones that are instead overly prescriptive (about grammar or what a "real" writer is), or otherwise problematic, please report them by leaving `_feedback` with the quote, or mention it on the support Discord. |
+| `_setShowPS off` / `on` | Show or hide all post-sprint text. Turning this off will hide quotes, updates, combined word counts, `_forgetme` help, and everything else which would otherwise be shown after the scoreboard. |
+| `_setAutoPings off` / `on` | Set whether sprinters who join should automatically be pinged (mentioned) at the start of the next few sprints. If off, users will not be added to the list of users be pinged at the start of future sprints. Users can still manually use `_pingme` or `_always`. Even with autopings off, the `_always_ping_role` setting will be respected, so if you have a @sprinter role which users can add themselves to, then they can use that to alert sprinters even with autopings off. |
 
 ## See also
 * [[ActiveSprinter]] (another role used by Sprinto)
