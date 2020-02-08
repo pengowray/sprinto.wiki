@@ -8,6 +8,8 @@ Also it avoids mistakes from Sprinto having to guess what you meant your startin
 
 So, sorry it can be annoying but there are reasons and I think overall it works better this way, so that's how it is.
 
+Note you can join a sprint at any time, even when it's started or waiting for final word counts.
+
 # Is there a way to keep a running scoreboard, set goals, or track progress over multiple sprints?
 
 No, sorry. Keeping track of sprints is high on my to-do list and I'd like to add these sorts of features eventually.
