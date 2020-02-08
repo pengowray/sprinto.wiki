@@ -1,6 +1,6 @@
 # Why do I need to join my own sprint? Shouldn't I join automatically?
 
-I've gone back and forth on it before, but this way seems best. Sprinto tries to warn you in case you forgot with "_your name_ (not joined)" when the sprint starts.
+I've gone back and forth on it before, but trhe way it is seems best. Sprinto tries to warn you in case you forgot to join by pinging you when the sprint starts and ends. e.g. "@yourname (not joined)"
 
 It's like this so other people in the channel can easily follow your lead and join too without having to look up documentation on how to do it. Unfortunately if you're running sprints by yourself this gives you an extra step.
 
