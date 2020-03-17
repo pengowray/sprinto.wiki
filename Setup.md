@@ -14,9 +14,11 @@ All requested permissions are optional: If you're worried about a robot uprising
 
 * Make sure you're logged in at [discordapp.com](https://discordapp.com/) and try to invite Sprinto again.
 
-* If you don't have permission, pass this link to the server owner or someone who has permission to add bots: https://discordapp.com/oauth2/authorize?client_id=421646775749967872&scope=bot&permissions=268448000 (It's the same link as the above), or try [the **Join** button on Sprinto's DiscordBots page](https://discordbots.org/bot/421646775749967872) (should also be the same link) <!-- or use Sprinto's `_invite`_ command... which sends you here now. -->
+* If you don't have permission, pass this link to the server owner or someone who has permission to add bots: https://discordapp.com/oauth2/authorize?client_id=421646775749967872&scope=bot&permissions=268448000, or ask them to try [the **Join** button on Sprinto's DiscordBots page](https://discordbots.org/bot/421646775749967872) <!-- or use Sprinto's `_invite`_ command... which sends you here now. -->
 
-**But what else can I do as a server admin? (Optional steps)**
+# Optional steps
+
+**But what else can I do as a server admin?**
 
 3. **Create a dedicated sprint room.** Sprinto usage can quickly overwhelm any chat room, so almost all servers create a dedicated sprint channel with a name like `#writing-sprints`, `#sprints-and-excerpts` or something thematically appropriate for their server like `#sprinting_dojo`. Sprinto often fails to see any usage when he has to share a general `#bots` channel. Some servers even have two sprint channels, one for short spontaneous sprints (perhaps 15 or 30 minutes) and one for longer, pre-planned sprints (up to an hour). Sprints started in different channels run independently. You cannot run more than one simultaneous sprint in one channel.
 
