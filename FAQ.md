@@ -16,7 +16,9 @@ No, sorry. Keeping track of sprints is high on my to-do list and I'd like to add
 
 # How about back-to-back sprints? (also called chain wars or word crawls)
 
-Nope, sorry. Also high on the list. The best way to do it right now is to run two sprints in different channels and have the second one start when the first ends. Bit of a kludge though.
+Nope, sorry. Also high on the list. 
+
+If you need one sprint to start the moment the other ends, the best way to do it right now is to run two sprints in different channels on your server. Have the second one start when the first ends. This will allow time for final word counts to be given for the first sprint.
 
 # What is Sprinto written in?
 
@@ -24,7 +26,7 @@ C# (net core) using the Discord.Net package and MongoDB. In production he runs o
 
 # Is Sprinto's source code available?
 
-I've released the [TimeSpanParser](https://github.com/quole/TimeSpanParser)—which I wrote for Sprinto—under an open source license. Sprinto's full source code has not yet been released. I plan to release it eventually though. If you have a wonderfully compelling reason for me to move that up the priority list and have me spend time preparing it for public release, like if you're an experienced developer who wants to help, then please let me know.
+I've released the [TimeSpanParser](https://github.com/pengowray/TimeSpanParser)—which I wrote for Sprinto—under a permissive open source license. Sprinto's full source code has not yet been released. I plan to release it eventually though. If you have a wonderfully compelling reason for me to move that up the priority list and have me spend time preparing it for public release, like if you're an experienced developer who wants to help, then please let me know.
 
 # How do I hide Sprinto from my @ mentions list?
 
