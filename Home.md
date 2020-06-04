@@ -71,12 +71,20 @@ Join once a sprint is started.
 | --- | --- |
 | `_dare` | Get a writing dare (via [nanowrimo.org](https://nanowrimo.org/word_sprints)) |
 
-## Pingme
-
-→ _See: [[pingme]]_
-
-* `_pingme` `_forgetme` `_always` `_never` `_pingstatus`
-
 ## Admin commands
 
-→ _See: [[SprintMC]]_
+→ [[SprintMC]] — Admin commands
+
+→ [[Setup]] — Inviting and setup
+
+→ [[ActiveSprinter]] — `_create_active_role`
+
+
+## More info:
+
+→ [[Sprint]] — options for `_sprint`
+
+→ [[pingme]] — `_pingme` `_forgetme` `_always` `_never` `_pingstatus`
+
+→ [[FAQ]]
+
