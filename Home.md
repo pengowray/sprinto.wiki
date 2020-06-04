@@ -58,7 +58,8 @@ Join once a sprint is started.
 
 | Command | Description |
 | --- | --- |
-| `_help` | Show help in the channel. It's not as complete as the help on this wiki. |
+| `_help` | Show basic help in the channel. |
+| `_longhelp` | Show longer help in the channel. It's not as complete as the help on this wiki. |
 | `_invite` | Generate a link to invite Sprinto to your own Discord server |
 | `_feedback ...` | Give your your suggestions and improvement ideas. A copy will be posted anonymously on the Sprinto Planet support guild. ⟨discord.gg/jWBcCYQ⟩ Please join to see the dev's response |
 
