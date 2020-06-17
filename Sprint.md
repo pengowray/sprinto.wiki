@@ -28,11 +28,13 @@ Shortcuts: (finds a nice "round" time to start between these times)
 
 | Shortcut | When will the sprint start |
 | --- | --- |
+| `now` | in 0s |
 | `in a few ticks` | in 30s to 60s |
 | `shortly` | in 1 to 2 minutes | 
 | `soon` | in 2 to 3 minutes | 
 | `iaf` or `in a few` | in 3 to 5 mins |
-| `iab` or `in a bit` | in 3 to 8 mins |
+| `iab` or `in a bit` | in 2½ to 7½ mins |
+| `aab` or `after a bit` | in 7½ to 12½ mins |
 | `later` | in 15 to 20 mins |
 
 ## Presets
@@ -43,11 +45,10 @@ Convenient ways to start a sprint.
 | --- | --- |
 | (default) | `_sprint for 15m in 1m` |
 | `quick` | `_sprint for 5m in 30s endtime 90s` |
-| `long` | `_sprint 30 in 30s to 5m` |
-| `marathon` | `_sprint for 60 in 30s to 15m endtime 10`|
+| `long` | `_sprint 30 in 2.5 to 7.5 mins` |
+| `marathon` | `_sprint for 60 in 7.5 to 12.5 mins endtime 10`|
 <!-- | `dreamily` | `_sprint for 10 in a bit` (in 3 to 8 mins) | -->
 <!-- | `just` | `_sprint now` | -->
-
 
 You can override any part of a preset. For example, `_sprint quick 10` will `_sprint for 10 minutes in 30 seconds endtime 90s`
 
