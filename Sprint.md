@@ -35,7 +35,7 @@ Shortcuts: (finds a nice "round" time to start between these times)
 | `iaf` or `in a few` | in 3 to 5 mins |
 | `iab` or `in a bit` | in 2½ to 7½ mins |
 | `aab` or `after a bit` | in 7½ to 12½ mins |
-| `later` | in 15 to 20 mins |
+| `later` | in 12½ to 17½ mins |
 
 ## Presets
 
