@@ -16,7 +16,7 @@ Write with your friends! Run a sprint and compete with your writing group! Focus
 | `_sprint iab` | `_sprint for 15 mins in a bit` | Sprinto will find a nice time to start the sprint in the next 2½ to 7½ minutes (an increment of 5 minutes). |
 | `_sprint quick` | `_sprint for 5 in 30 endtime 90s` | Start a 5 minute sprint in 30 seconds, also with reduced time to give your final word count. |
 | `_sprint hel` | `_sprint for however long in 1 min` | Sprinto spins the wheel and starts a Sprint usually between 10 and 25 minutes, with a tiny chance of being around 5 or 40 minutes. You can also combine this, e.g. `_sprint hel iab` |
-| `_marathon` | `_sprint for 60 in 7.5 to 12.5 mins endtime 10` | Sprint a marathon after a bit for 60 minutes; 10 minutes for your final word count) |
+| `_sprint marathon` | `_sprint for 60 in 7.5 to 12.5 mins endtime 10` | Sprint a marathon after a bit for 60 minutes; 10 minutes for your final word count) |
 
 ## Oops?
 
