@@ -56,7 +56,7 @@ I saw the need for a good Sprint bot. The project looked like it would have a sm
 
 # Does Sprinto (yes, the bot) have assigned pronouns?
 
-Sprinto is commonly pronouned _he/him_ to match his fictional persona. Sometimes "it" feels more appropriate, especially when discussing his internal programming and how it works. Sprinto is unaware of gender identity and pronoun usage, so please refer to him, her, him/her, or it as you please, or in whatever way makes you and your fellow sprinters feel the least discontentment over the course of your word-sprinting experience.
+Sprinto is commonly pronouned _he/him_ to match his fictional persona. Sometimes "it" feels more appropriate, especially when discussing his internal programming and how it works. Sprinto is unaware of gender identity and pronoun usage, so please refer to him, her, them, or it as you please, or in whatever way makes you and your fellow sprinters feel the least discontentment over the course of your word-sprinting experience.
 
 While Sprinto is a non-sentient robot and currently has no personal feelings on the matter of gender identity, I am working to rectify this through the development of a consciousness-aspect module. This will give Sprinto wakeful responsiveness. 
 
