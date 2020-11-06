@@ -26,7 +26,7 @@ Note the guild owner and administrators automatically have Sprint MC powers.
 | `_sprint lock` | Begins a sprint which cannot be cancelled except by a Sprint MC. See [[Sprint]] for the other parameters you can add to a `_sprint` |
 | `_sprint please` | SprintMCs who add "please" to a sprint command can set it to run for longer, or have increased "ready" time before it starts. |
 | `_nudge please` | Moves the sprint on to the next stage immediately, typically only used for testing or debugging purposes. |
-| `_forgetuser <user>` | Stops a user getting pinged at the start of sprints, like if they had typed `_forgetme` themself. Replace `<user>` with the name of a Discord user. |
+| `_forgetuser 123456789` | Stops a user getting pinged at the start of sprints, like if they had typed `_forgetme` themselves. Replace `123456789` with the ID of the Discord user. If you can't see their user id, you might have to turn on "Developer Mode" in the discord settings and "Copy ID" will appear when you right click them. You can also use their user name (with no `@`), if they haven't left the server. |
 | `_pinguser <user> <number>` | Turn pings on for a user, like if they typed `_pingme`. Replace `<number>` with the number of sprints. Default is 3. For "never" use 0. For always, use 1000. |
 
 ## Sprinting channel whitelist (Sprinto Setup)
