@@ -1,12 +1,10 @@
 # Why do I need to join my own sprint? Shouldn't I join automatically?
 
-I've gone back and forth on it before, but the way it is seems best. Sprinto tries to warn you in case you forgot to join by pinging you when the sprint starts and ends. e.g. "@yourname (not joined)"
+1. Sprinto doesn't know your starting word count, and doesn't want to guess.
 
-It's like this so other people in the channel can easily follow your lead and join too without having to look up documentation on how to do it. Unfortunately if you're running sprints by yourself this gives you an extra step.
+2. So other people in the channel can easily follow your lead and join too without having to look up documentation on how to do it.
 
-Also it avoids mistakes from Sprinto having to guess what you meant your starting word count to be. 
-
-So, sorry it can be annoying but there are reasons and I think overall it works better this way, so that's how it is.
+3. You'll get pinged anyway. Sprinto warns you at the start and end of sprints, in case you forgot to join your own sprint.
 
 Note you can join a sprint at any time, even when it's started or waiting for final word counts.
 
@@ -26,11 +24,13 @@ C# (net core) using the Discord.Net package and MongoDB. In production he runs o
 
 # Is Sprinto's source code available?
 
-I've released the [TimeSpanParser](https://github.com/pengowray/TimeSpanParser)—which I wrote for Sprinto—under a permissive open source license. Sprinto's full source code has not yet been released. I plan to release it eventually though. If you have a wonderfully compelling reason for me to move that up the priority list and have me spend time preparing it for public release, like if you're an experienced developer who wants to help, then please let me know.
+I've released the [TimeSpanParser](https://github.com/pengowray/TimeSpanParser)—which I wrote for Sprinto—under a permissive open source license. Sprinto's full source code has not yet been released. I plan to release it eventually. If you have a wonderfully compelling reason for me to move that up the priority list and have me spend time preparing it for public release, like if you're an experienced developer who wants to help, then please let me know.
 
 # How do I hide Sprinto from my @ mentions list?
 
-I consider this a bug in Discord. You can [vote to make the issue more visible to Discord's developers](https://support.discordapp.com/hc/en-us/community/posts/360036052991-Add-Include-mentions-by-bots-to-the-display-list-for-Recent-Mentions-so-it-can-be-turned-off-). 
+I consider this a bug in Discord. You can vote to make the issue more visible to Discord's developers:
+
+https://support.discord.com/hc/en-us/community/posts/360036052991-Add-Include-mentions-by-bots-to-the-display-list-for-Recent-Mentions-so-it-can-be-turned-off- 
 
 See above link for details. No one has ever actually brought this issue up to me but it bugs me anyway. If it bugs you too, let me know and I'll look at how else I could have Sprinto address people, as it's not really that hard to change, I just haven't found anything very obviously better than @ing people.
 
@@ -52,7 +52,7 @@ Similar issues arise for attempting to end a sprint early if all sprinters final
 
 # Why did you create Sprinto?
 
-I saw the need for a good Sprint bot. The project looked like it would have a small, limited scope (incorrect), that I could complete quickly (also incorrect), and then I could move onto bigger and better Discord bots (I haven't), and it would encourage me to do more creative writing (nope, I've been too busy maintaining Sprinto and the documentation).
+I saw the need for a good Sprint bot. The project looked like it would have a small, limited scope (incorrect), that I could complete quickly (also incorrect), and then I could move onto bigger and better Discord bots (I haven't), and it would encourage me to do more creative writing (nope, I've been too busy maintaining Sprinto and this documentation).
 
 # Does Sprinto (yes, the bot) have assigned pronouns?
 
