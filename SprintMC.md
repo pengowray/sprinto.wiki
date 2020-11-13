@@ -69,6 +69,8 @@ Note again, this feature isn't yet widely enabled. Request it on Sprinto Planet.
 
 ## Channel settings
 
+All settings can be set to `on`, `off` or `default`
+
 | Command | Description |
 | --- | --- |
 | `_settings` | Display values of channel settings. |
@@ -79,4 +81,5 @@ Note again, this feature isn't yet widely enabled. Request it on Sprinto Planet.
 | `_setShowWallTime off` / `on` / `sometimes` | Show or hide display of the ending "wall time" when sprint starts. e.g. "(Runs until ⏰ :30)". With `sometimes` (the default) it will only be shown if the sprint ends near an exact minute. With `on` it will be always shown (at least for sprints longer than 2 minutes). Wall time also shown with the `_time` command for both `on` and `sometimes`. |
 
 ## See also
+* [[Setup]] (setting up Sprinto)
 * [[ActiveSprinter]] (another role used by Sprinto)
