@@ -1,20 +1,17 @@
 Commands available to guild owners, administrators and Sprint MCs. 
 
-Sprinto considers anyone who has a role named "Sprint MC" to be a Sprint MC. The guild owner and administrators automatically have _Sprint MC_ powers even without having the Sprint MC role.
+A _Sprint MC_ is someone with extra privileges on a server. A server's owner, its administrators, and anyone with a role named `Sprint MC` are all _Sprint MCs_. A _Sprint MC_ can cancel any sprint, remove a user from the the ping list, set which channels sprints run in, and a other miscellaneous things (listed below). 
+
+Sprinto considers anyone who has a role named `Sprint MC` or `Sprint MCs` (space optional, any capitalization) to be a _Sprint MC_. Sprinto doesn't create the role for you, so you'll have to create it the same way as creating any other Discord role. The role is optional. There's no need to have anyone with the role to run sprints.
+
+More fine grained control of Sprinto privileges is not available. If you need a more specific role for your server (e.g. a role which only allows `_cancel please` and `_nudge please`) please provide `_feedback` and tell me about your situation.
 
 ## Notes about Sprint MC commands
 
 * "Please" is required for many Sprint MC commands. It's also used with some commands without needing Sprint MC power, for example to set your word count to a negative number.
 * Instead of "please" you can also use "pls", "thanks" or "merci"
 * More SprintMC commands may be added in future.
-
-## Sprint MC role set up
-
-Sprint MCs are optional, and not required to run a sprint. 
-
-If you don't have this role set up on your server yet, you'll have to create it manually through Discord, the same way as creating any other role. Sprinto doesn't create the role automatically. The role may be named any of the following, with any capitalization: "SprintMC", "SprintMCs", "Sprint MC", "Sprint MCs". 
-
-Note the guild owner and administrators automatically have Sprint MC powers.
+* Guild owner and administrators automatically have Sprint MC powers.
 
 # Sprint MC commands
 
@@ -26,7 +23,7 @@ Note the guild owner and administrators automatically have Sprint MC powers.
 | `_sprint lock` | Begins a sprint which cannot be cancelled except by a Sprint MC. See [[Sprint]] for the other parameters you can add to a `_sprint` |
 | `_sprint please` | SprintMCs who add "please" to a sprint command can set it to run for longer, or have increased "ready" time before it starts. |
 | `_nudge please` | Moves the sprint on to the next stage immediately, typically only used for testing or debugging purposes. |
-| `_forgetuser 123456789` | Stops a user getting pinged at the start of sprints, like if they had typed `_forgetme` themselves. Replace `123456789` with the ID of the Discord user. If you can't see their user id, you might have to turn on "Developer Mode" in the discord settings and "Copy ID" will appear when you right click them. You can also use their user name (with no `@`), if they haven't left the server. |
+| `_forgetuser 123456789` | Stops a user getting pinged at the start of sprints, as if they had typed `_forgetme` themselves. Replace `123456789` with the ID of the Discord user. If you can't see their user id, you might have to turn on "Developer Mode" in Discord settings, then "Copy ID" will appear when you right click the user. You can also use their user name (with no `@`), if they haven't left the server. |
 | `_pinguser <user> <number>` | Turn pings on for a user, like if they typed `_pingme`. Replace `<number>` with the number of sprints. Default is 3. For "never" use 0. For always, use 1000. |
 
 ## Sprinting channel whitelist (Sprinto Setup)
@@ -57,7 +54,7 @@ Notes:
 
 # Voice
 
-Sprinto Voice is currently in beta. These commands may not be available on your server yet. 
+Sprinto Voice is currently in beta. These commands may not be available on your server unless you've requested it. 
 
 Sprinto will automatically join the first voice channel it finds with "sprint" in the name (e.g. "🔊 Sprinting talk"). You can set it manually with `_set_voice_home_here`, or disable Sprinto using voice with `_voice_home_off`. If Sprinto's previous voice channel is removed you may have to use `_reset_voice_home` to find another one.
 
