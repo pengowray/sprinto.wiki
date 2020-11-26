@@ -1,0 +1,35 @@
+Want to scheduling sprints more than an hour in advance, or set up multiple sprints in a row? You can use Carl-bot for this purpose. Sprinto may get a built-in way in future, but for now there's Carl-bot, a popular Discord bot which is developed completely independently of Sprinto (I have nothing to do with it!)
+
+# Scheduling Sprints with Carl-bot
+
+Setup:
+1. Invite Carl-bot to your Discord server by clicking "+ Invite" at https://carl.gg/ 
+
+  Tip: Be sure you're logged in at discord.com.
+
+  Tip: Carl-bot does not require any special permissions to interact with Sprinto. So, if you're not using Carl-bot for other purposes, you can leave them all unchecked.
+
+2. Tell Sprinto it's OK to listen to Carl-bot in each sprinting channel: `_setListenToCarl on` (otherwise Sprinto ignores all messages from all bots)
+
+Scheduling a Sprint:
+
+`!autofeed silent <time> <sprint command>`
+
+example:
+
+`!autofeed silent 24h _sprint in a bit for 30`
+
+See Carl-bot's autofeed documentation for more: 
+
+* https://docs.carl.gg/utilities/announcements/
+
+Notes:
+
+* Use `_setListenToCarl on` in every Sprint channel where you might schedule a sprint
+* Set your time zone via the dashboard at https://carl.gg 
+* Sprinto will not prevent someone other than Carl-bot running another conflicting Sprint which runs over the scheduled start time.
+* When running chain sprints (back to back sprints), be mindful of the "end time" to finish up Sprint. You can set this manually to make it more predictable. e.g. `_sprint in 2 for 15 endtime 5`
+* If you work out some commands for scheduling a nice series sprints, feel free to share it on the Sprinto discord server. I would like to add more examples or tips to this doc. 
+* Use `_always_ping_role <role name>` to have Sprinto always ping a role when a new sprint is announced. See: [SprintMC: Always ping a role at sprint start](SprintMC#always-ping-a-role-at-sprint-start)
+
+Please do not abuse the bots. Don't, for example, schedule very large numbers of sprints that you don't intend for anyone to join. Abuse may lead to your account and/or your Discord server being barred from using Sprinto.
