@@ -3,7 +3,10 @@ Want to scheduling sprints more than an hour in advance, or set up multiple spri
 # Scheduling Sprints with Carl-bot
 
 Setup:
-1. Invite Carl-bot to your Discord server by clicking "+ Invite" at https://carl.gg/ 
+
+0. Invite Sprinto to your server — see [[Setup]]
+
+1. Invite Carl-bot to your Discord server by clicking "+ Invite" at [carl.gg](https://carl.gg/)
 
   Tip: Be sure you're logged in at discord.com.
 
