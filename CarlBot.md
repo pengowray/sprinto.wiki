@@ -22,9 +22,12 @@ example:
 
 `!autofeed silent 24h _sprint in a bit for 30`
 
+You also can edit or add autofeeds in the Carl-bot dashboard: (carl.gg)[https://carl.gg/)
+
 See Carl-bot's autofeed documentation for more: 
 
 * https://docs.carl.gg/utilities/announcements/
+
 
 Notes:
 
