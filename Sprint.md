@@ -12,6 +12,8 @@ You can include one `<duration>`, one `<when>`, one `<preset>`, and any number o
 | `for <minutes>` | `_sprint for 20` | 20 minutes |
 | `until :<MM>` | `_sprint until :45` | From the start time until quarter-to (in almost all timezones) |
 | `hel` | `_sprint hel` | "however long" — Sprinto spins the wheel and starts a Sprint usually between 10 and 25 minutes, with a tiny chance of being around 5 or 40 minutes |
+| `ntl` | `_sprint ntl` | "not too long" — Sprinto spins the wheel and starts a Sprint between 5 and 20 minutes |
+
 ## When?
 
 | Parameter | Example | When will the example sprint start |
