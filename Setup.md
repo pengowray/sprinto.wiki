@@ -2,15 +2,15 @@
 
 **Steps:**
 
-1. **[Invite Sprinto](https://discordapp.com/oauth2/authorize?client_id=421646775749967872&scope=bot&permissions=268448000)** — Bring Sprinto to your Discord server. 
+1. **[Invite Sprinto](https://discordapp.com/oauth2/authorize?client_id=421646775749967872&scope=bot&permissions=2419424576)** — Bring Sprinto to your Discord server. 
 
 ![Screenshot](https://i.imgur.com/baDQffR.png)
 
-All requested permissions are optional: If you're worried about a robot uprising, you can uncheck them all and still run sprints just fine. But they are recommended for extra features (current and future).
+2. That's it. You're ready to Sprint! Type `_sprint` in a channel to start a sprint.
 
-2. That's it. You're ready to Sprint! Type `_sprint` in the channel you want to start a sprint.
+## Troubleshooting and notes 
 
-**Troubleshooting**
+* All requested permissions are optional: If you're worried about a robot uprising, you can uncheck them all and still run sprints just fine. But they are recommended for extra features (current and future).
 
 * Make sure you're logged in at [discord.com](https://discord.com/) and try to invite Sprinto again.
 
