@@ -14,7 +14,7 @@
 
 * Make sure you're logged in at [discord.com](https://discord.com/) and try to invite Sprinto again.
 
-* If you don't have permission, pass this link to the server owner or someone who has permission to add bots: https://discordapp.com/oauth2/authorize?client_id=421646775749967872&scope=bot&permissions=268448000, or ask them to try [the **Join** button on Sprinto's DiscordBots page](https://discordbots.org/bot/421646775749967872) <!-- or use Sprinto's `_invite`_ command... which sends you here now. -->
+* If you don't have permission, pass the invite link to the server owner or someone who has permission to add bots: https://discordapp.com/oauth2/authorize?client_id=421646775749967872&scope=bot&permissions=2419424576, or ask them to try [the **Join** button on Sprinto's DiscordBots page](https://discordbots.org/bot/421646775749967872) <!-- or use Sprinto's `_invite`_ command... which sends you here now. -->
 
 # Optional steps
 
