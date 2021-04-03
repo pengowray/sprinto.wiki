@@ -1,1 +1,1 @@
-**[Invite Sprinto](https://discordapp.com/oauth2/authorize?client_id=421646775749967872&scope=bot&permissions=268448000) ⸻ [Join Support Server](https://discord.gg/7ZSuEgM) ⸻ [discordbots.org](https://discordbots.org/bot/421646775749967872) ⸻ [Sprinto on Patreon](https://www.patreon.com/pengowray)**
+**[Invite Sprinto](https://discord.com/oauth2/authorize?client_id=421646775749967872&scope=bot&permissions=2419424576) ⸻ [Join Support Server](https://discord.gg/7ZSuEgM) ⸻ [top.gg](https://top.gg/bot/421646775749967872) ⸻ [Sprinto on Patreon](https://www.patreon.com/pengowray)**
