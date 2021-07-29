@@ -69,7 +69,7 @@ Join once a sprint is started.
 
 | Command | Description |
 | --- | --- |
-| `_dare` | Get a writing dare (via [nanowrimo.org](https://nanowrimo.org/word_sprints)) |
+| `_dare` | Get a writing dare (via now deleted [nanowrimo.org](https://nanowrimo.org/word_sprints) word_sprints page) |
 
 ## Admin commands
 
