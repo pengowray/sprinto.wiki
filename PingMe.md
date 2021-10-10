@@ -22,7 +22,7 @@ Use `_pingme` to be mentioned when the next sprint starts even if you haven't sp
 
 | Command | Description |
 | --- | --- |
-| `_forgetuser <user>` | Stops a user getting pinged at the start of sprints, like if they had typed `_forgetme` themself. Replace `<user>` with the name of a Discord user. |
+| `_forgetuser 123456789` | Stops a user getting pinged at the start of sprints, as if they had typed `_forgetme` themselves. Replace `123456789` with the ID of the Discord user. If you can't see their user id, you might have to turn on "Developer Mode" in Discord settings, then "Copy ID" will appear when you right click the user. You can also use their user name (with no `@`), if they haven't left the server, but the ID is more reliable. |
 | `_pinguser <user> <number>` | Turn pings on for a user, like if they typed `_pingme`. Replace `<number>` with the number of sprints. Default is 3. For "never" use 0. For always, use 1000. |
 | `_always_ping_role <role>` | See: [SprintMC: Always ping a role at sprint start](SprintMC#always-ping-a-role-at-sprint-start) |
 
