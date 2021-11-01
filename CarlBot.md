@@ -39,3 +39,5 @@ Notes:
 * Use `_always_ping_role <role name>` to have Sprinto always ping a role when a new sprint is announced. See: [SprintMC: Always ping a role at sprint start](SprintMC#always-ping-a-role-at-sprint-start)
 
 Please do not abuse the bots. Don't, for example, schedule very large numbers of sprints that you don't intend for anyone to join. Abuse may lead to your account and/or your Discord server being barred from using Sprinto.
+
+If you'd like to use another scheduling bot other than carl-bot, please suggest it on the Sprinto discord or with the `_feedback` command. Unfortunately reminder-bot can't be used (Sprinto can't see its webhook-style reminder messages).
