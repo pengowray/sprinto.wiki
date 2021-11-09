@@ -33,8 +33,8 @@ More fine grained control of Sprinto privileges is not available. If you need a 
 | `_cancel please` | (MC) Forces a running sprint to end, regardless of how many sprinters have joined. |
 | `_sprint lock` | (MC) Begins a sprint which cannot be cancelled except by a Sprint MC. See [[Sprint]] for the other parameters you can add to a `_sprint` |
 | `_sprint please` | (MC) SprintMCs who add "please" to a sprint command can set it to run for longer, or have increased "ready" time before it starts. |
-| `_nudge please` | Moves the sprint on to the next stage immediately, typically only used for testing or debugging purposes. |
-| `_forgetuser 123456789` | (MC) Stops a user getting pinged at the start of sprints, as if they had typed `_forgetme` themselves. Replace `123456789` with the ID of the Discord user. If you can't see their user id, you might have to turn on "Developer Mode" in Discord settings, then "Copy ID" will appear when you right click the user. You can also use their user name (with no `@`), if they haven't left the server. |
+| `_nudge please` | (MC) Moves the sprint on to the next stage immediately, typically only used for testing or debugging purposes. |
+| `_forgetuser 123456789` | (MC) Stops a user getting pinged at the start of sprints, as if they had typed `_forgetme` themselves. Replace `123456789` with the ID of the Discord user. If you can't see their user id, you might have to turn on "Developer Mode" in Discord settings, then "Copy ID" will appear when you right click the user. You can also use their user name (with no `@`), if they haven't left the server. Use `_forgetallusers` (SA) to forget all users. |
 | `_pinguser <user> <number>` | (MC) Turn pings on for a user, like if they typed `_pingme`. Replace `<number>` with the number of sprints. Default is 3. For "never" use 0. For always, use 1000. |
 
 ## Sprinting channel whitelist (Sprinto Setup)
@@ -73,10 +73,10 @@ Note again, this feature isn't yet widely enabled. Request it on Sprinto Planet.
 
 | Command | Description |
 | --- | --- |
-| `_set_voice_home_here` | Join a voice channel first, then enter `_set_voice_home_here`. This sets Sprinto's voice channel (server-wide setting) |
-| `_reset_voice_home` | Set Sprint's voice channel to the default (i.e. any voice channel with "sprint" in the name) |
-| `_voice_home_on` | Allow Sprinto to join voice channels on your Discord server (defaults to on) | 
-| `_voice_home_off` | Stop Sprinto joining voice channels |
+| `_set_voice_home_here` | (SA) Join a voice channel first, then enter `_set_voice_home_here`. This sets Sprinto's voice channel (server-wide setting) |
+| `_reset_voice_home` | (SA) Set Sprint's voice channel to the default (i.e. any voice channel with "sprint" in the name) |
+| `_voice_home_on` | (MC) Allow Sprinto to join voice channels on your Discord server (defaults to on) | 
+| `_voice_home_off` | (MC) Stop Sprinto joining voice channels |
 
 ## Channel settings
 
