@@ -73,7 +73,7 @@ Join once a sprint is started.
 
 ## Admin commands
 
-→ [[SprinAdmin]] — Admin commands
+→ [[SprintAdmin]] — Admin commands
 
 → [[Setup]] — Inviting and setup
 
