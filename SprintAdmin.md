@@ -53,7 +53,7 @@ If members of your Discord server can self assign roles (for example via another
 
 | Command | Description |
 | --- | --- |
-| `_always_ping_role <role>` | (A) The `<role>` will always be pinged whenever a new sprint starts. Replace `<role>` with the name or ID of a role. |
+| `_always_ping_role <role>` | (A) The `<role>` will always be pinged whenever a new sprint starts. Replace `<role>` with the name or ID of a role. You may wish to use this in combination with `_setAutoPings off` (to stop Sprinto pinging individual users at the start of a sprint) |
 | `_never_ping_role <role>` | (A) Remove `<role>` from the "always ping" list. |
 | `_clear_ping_roles` | (A) Remove all roles from the "always ping" list. |
 
