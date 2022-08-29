@@ -16,13 +16,13 @@ Setup:
 
 Scheduling a Sprint:
 
-`!autofeed silent <time> <sprint command>`
+`!autofeed silent <time> <@421646775749967872> <sprint command>`
 
 example:
 
-`!autofeed silent 24h _sprint in a bit for 30`
+`!autofeed silent 24h <@421646775749967872> sprint in a bit for 30`
 
-You also can edit or add autofeeds, and set how often they recur, in the Carl-bot dashboard: [carl.gg](https://carl.gg/)
+You also can edit or add autofeeds, and set how often they recur, in the Carl-bot dashboard: [carl.gg](https://carl.gg/). 
 
 See Carl-bot's autofeed documentation for more: 
 
