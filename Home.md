@@ -36,12 +36,12 @@ Join once a sprint is started.
 ## Some different ways to declare or update your word count
 | Command | Description |
 | --- | --- |
-| `/wc 10150` | When time's up, declare the word count of your document is now 10,150. If you started with 0 words, your word count might look more like `/wc 150`. |
-| `/wc -` | At the end of a sprint you may wish to simply leave your word count unchanged. Don't forget the dash `-` without it, Sprinto will just show your current word count. |
-| `/wc 150 new` | If you know how many _new_ words you've written, but perhaps changed documents or lost track of your starting word count, you can just declare how many of your words are `new` (written during the sprint). Use `/wc 0 new` to reset your word count. |
-| `/wc +50` or `/wc add 50` | Add another 50 new words to your count. Perhaps from your second manuscript. |
-| `/wc 10150 final` | Give your final word count early, before the sprint is over. This way Sprinto won't wait for another `/wc` from you after time's up. |
-| `/join 15000` | You can rejoin a sprint with a different number of starting words before giving your `wc`. Sometimes it's easier. |
+| `/words 10150` | When time's up, declare the word count of your document is now 10,150. If you started with 0 words, your word count might look more like `/words 150`. |
+| `/words -` | At the end of a sprint you may wish to simply leave your word count unchanged. Don't forget the dash `-` without it, Sprinto will just show your current word count. |
+| `/words 150 new` | If you know how many _new_ words you've written, but perhaps changed documents or lost track of your starting word count, you can just declare how many of your words are `new` (written during the sprint). Use `/words 0 new` to reset your word count. |
+| `/words +50` or `/words add 50` | Add another 50 new words to your count. Perhaps from your second manuscript. |
+| `/words 10150 final` | Give your final word count early, before the sprint is over. This way Sprinto won't wait for another `/words` from you after time's up. |
+| `/join 15000` | You can rejoin a sprint with a different number of starting words before giving your word count with `/words`. Sometimes it's easier. |
 | `/join just 200 final` | Late to the party? Forgot to join? Dive-bomb in just before the finish line with just your final tally and surprise everyone! You can't use this to join a sprint before it's fully underway. |
 | Why are there so many commands? | The top one is all you need to use. The rest are just for your convenience. |
 
@@ -49,7 +49,7 @@ Join once a sprint is started.
 
 | Command | Description |
 | --- | --- |
-| `/wc` | By itself will show your current word count. |
+| `/words` | By itself will show your current word count. |
 | `/time` | How long is remaining? |
 | `/leave` | Leave a sprint you have joined |
 | `/cancel` | Cancel the active sprint |
@@ -69,7 +69,7 @@ Join once a sprint is started.
 
 | Command | Description |
 | --- | --- |
-| `_dare` | Get a writing dare (via now deleted [nanowrimo.org](https://nanowrimo.org/word_sprints) word_sprints page) |
+| `@sprinto dare` | Get a writing dare (via now deleted [nanowrimo.org](https://nanowrimo.org/word_sprints) word_sprints page) |
 
 ## Admin commands
 
