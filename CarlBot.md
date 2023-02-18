@@ -22,6 +22,10 @@ example:
 
 `!autofeed silent 24h <@421646775749967872> sprint in a bit for 30`
 
+Or with slash commands, use CarlBot's `autofeeds silent` command:
+
+`/autofeeds silent` duration:`24h` message:`<@421646775749967872> sprint in a bit for 30`
+
 You also can edit or add autofeeds, and set how often they recur, in the Carl-bot dashboard: [carl.gg](https://carl.gg/). 
 
 See Carl-bot's autofeed documentation for more: 
