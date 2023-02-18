@@ -14,15 +14,9 @@ Setup:
 
 2. Tell Sprinto it's OK to listen to Carl-bot in each sprinting channel: `/setup-set-listen-to-carl setting:On` (otherwise Sprinto ignores all messages from all bots)
 
-Scheduling a Sprint with Carl-bot:
-
-`!autofeed silent <time> <@421646775749967872> <sprint command>`
+Scheduling a Sprint with Carl-bot, use the `autofeeds silent` command:
 
 example:
-
-`!autofeed silent 24h <@421646775749967872> sprint in a bit for 30`
-
-Or with slash commands, use CarlBot's `autofeeds silent` command:
 
 `/autofeeds silent` duration:`24h` message:`<@421646775749967872> sprint in a bit for 30`
 
@@ -31,7 +25,6 @@ You also can edit or add autofeeds, and set how often they recur, in the Carl-bo
 See Carl-bot's autofeed documentation for more: 
 
 * https://docs.carl.gg/utilities/announcements/
-
 
 Notes:
 
