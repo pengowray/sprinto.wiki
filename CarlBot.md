@@ -28,13 +28,13 @@ See Carl-bot's autofeed documentation for more:
 
 Notes:
 
-* Use `/setup-set-listen-to-carl setting:On` or `@Sprinto _setListenToCarl on` in every Sprint channel where you might schedule a sprint
+* Use `/setup-set-listen-to-carl` setting:`On` or `@Sprinto _setListenToCarl on` in every Sprint channel where you might schedule a sprint
 * `<@421646775749967872>` is to @Sprinto. This method is more reliable than just typing `@Sprinto`
 * Set your time zone via the dashboard at https://carl.gg 
 * Sprinto will not prevent someone other than Carl-bot running another conflicting Sprint which runs over the scheduled start time.
 * When running chain sprints (back to back sprints), be mindful of the "end time" to finish up Sprint. You can set this manually to make it more predictable. (And you might want to give another minute between sprints to be sure they don't overlap). For example, this sprint gives 5 minutes for word counts: `_sprint in 2 for 15 endtime 5`
 * If you work out some commands for scheduling a nice series sprints, feel free to share it on the Sprinto discord server. I would like to add more examples or tips to this doc. 
-* Use `/setup-pingroles-set` to have Sprinto always ping a role when a new sprint is announced. See: [SprintMC: Always ping a role at sprint start](SprintMC#always-ping-a-role-at-sprint-start)
+* Use `/setup-pingroles-set` role:`@role` to have Sprinto always ping a role when a new sprint is announced. See: [SprintMC: Always ping a role at sprint start](SprintMC#always-ping-a-role-at-sprint-start)
 
 Please do not abuse the bots. Don't, for example, schedule very large numbers of sprints that you don't intend for anyone to join. Abuse may lead to your account and/or your Discord server being barred from using Sprinto.
 
