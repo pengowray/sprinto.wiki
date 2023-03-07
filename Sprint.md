@@ -11,8 +11,20 @@ You can include one `<duration>`, one `<when>`, one `<preset>`, and any number o
 | `<minutes>` | `/sprint 20` | 20 minutes |
 | `for <minutes>` | `/sprint for 20` | 20 minutes |
 | `until :<MM>` | `/sprint until :45` | From the start time until quarter-to (in almost all timezones) |
-| `hel` | `/sprint hel` | "however long" — Spin the wheel and start a sprint usually between 10 and 25 minutes, with a tiny chance of being around 5 or 40 minutes |
-| `ntl` | `/sprint ntl` | "not too long" — Start a sprint that's randomly between 5 and 20 minutes |
+
+## Duration – random options
+
+Undecided? You can choose a random length for your sprints.
+
+| Wheel (long name) | Short Example | min – max | How long will the sprint be? |
+| --- | --- | --- | --- |
+| `however long` | `/sprint hel` | 5 – 40m | The original random sprint. Spin the wheel and start a sprint usually between 10 and 25 minutes, with a tiny chance of being around 5 or 40 minutes |
+| `not too long` | `/sprint ntl` | 5 – 20m |  Start a sprint that's randomly between 5 and 20 minutes |
+| `not long` | `/sprint nl` | 5 – 12m |  Start a sprint for between 5 and 12 minutes |
+| `flash` | `/sprint flash` | 2.5 – 10.5m |  Sprint for 2.5 to 10.5 minutes | 
+| `micro` | `/sprint micro` | 1 – 6m |  μ-sprint for between 1 to 6 minutes |
+| `not too short` | `/sprint nts` | 20 – 60m |  Sprint for between 20 and 60 minutes. *coming soon |
+| `i don't know how long` | `/sprint idk` | 1 – 60m |  Sprint between 1 and 60 minutes with a 60× higher chance of a 1 minute sprint vs a 60 minute sprint. [60/1830 = 3% chance of a 1-minute sprint; 59/1830 of a two-minute sprint, etc.] |
 
 ## When?
 
