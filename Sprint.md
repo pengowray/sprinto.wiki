@@ -23,7 +23,7 @@ Undecided? You can choose a random length for your sprints.
 | `not long` | `/sprint nl` | 5 – 12m |  Start a sprint for between 5 and 12 minutes |
 | `not too long` | `/sprint ntl` | 5 – 20m |  Start a sprint that's randomly between 5 and 20 minutes |
 | `however long` | `/sprint hel` | 5 – 40m | The original random sprint. Spin the wheel and start a sprint usually between 10 and 25 minutes, with a tiny chance of being around 5 or 40 minutes |
-| `i don't know how long` | `/sprint idk` | 1 – 60m |  Sprint between 1 and 60 minutes with a 60× higher chance of a 1 minute sprint vs a 60 minute sprint. [60/1830 = 3% chance of a 1-minute sprint; 59/1830 of a two-minute sprint, etc.] |
+| `i don't know how long` | `/sprint idk` | 1 – 60m |  Sprint between 1 and 60 minutes with a 60× higher chance of a 1 minute sprint vs a 60 minute sprint. [60/1830 (=3%) chance of a 1-minute sprint; 59/1830 chance of a two-minute sprint, 58/1830 chance of a three-minute sprint, etc.] |
 | `not too short` | `/sprint nts` | 20 – 60m |  Sprint for between 20 and 60 minutes. *coming soon |
 
 ## When?
