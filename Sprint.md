@@ -43,7 +43,7 @@ Shortcuts: (finds a nice "round" time to start between these times)
 | Shortcut | When will the sprint start |
 | --- | --- |
 | `now` | in 0s |
-| `in a few ticks` | in 30s to 60s |
+| `real soon` or `in a few ticks` | in 30s to 60s |
 | `shortly` | in 1 to 2 minutes | 
 | `soon` | in 2 to 3 minutes | 
 | `iaf` or `in a few` | in 3 to 5 mins |
