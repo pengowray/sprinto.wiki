@@ -1,3 +1,9 @@
+# Sprinto isn't responding to my commands
+
+Discord's slash commands can be terribly inconsistent. There are many possible issues and I've written up a trouble shooting guide here:
+
+https://www.patreon.com/posts/71439355
+
 # Why do I need to join my own sprint? Shouldn't I join automatically?
 
 1. Sprinto doesn't know your starting word count and doesn't want to guess.
