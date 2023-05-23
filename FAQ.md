@@ -1,6 +1,6 @@
 # Why do I need to join my own sprint? Shouldn't I join automatically?
 
-1. Sprinto doesn't know your starting word count, and doesn't want to guess.
+1. Sprinto doesn't know your starting word count and doesn't want to guess.
 
 2. So other people in the channel can easily follow your lead and join too without having to look up documentation on how to do it.
 
@@ -20,7 +20,7 @@ If you need one sprint to start the moment the other ends, the best way to do it
 
 # What is Sprinto written in?
 
-C# (net core) using the Discord.Net package and MongoDB. In production he runs on Linux; in testing, Windows.
+C# using the Discord.Net package and MongoDB. In production he runs on Linux; in testing, Windows.
 
 # Is Sprinto's source code available?
 
@@ -28,11 +28,11 @@ I've released the [TimeSpanParser](https://github.com/pengowray/TimeSpanParser)â
 
 # How do I hide Sprinto from my @ mentions list?
 
-I consider this a bug in Discord. You can vote to make the issue more visible to Discord's developers:
+You can vote to make the issue more visible to Discord's developers here:
 
 https://support.discord.com/hc/en-us/community/posts/360036052991-Add-Include-mentions-by-bots-to-the-display-list-for-Recent-Mentions-so-it-can-be-turned-off- 
 
-See above link for details. No one has ever actually brought this issue up to me but it bugs me anyway. If it bugs you too, let me know and I'll look at how else I could have Sprinto address people, as it's not really that hard to change, I just haven't found anything very obviously better than @ing people.
+This issue has been reduced somewhat since Discord introduced chat replies, and I should probably say no one's ever actually brought this up to me, so maybe it's not really frequently asked.
 
 # Would it be possible that the WPM stat would actually be counted for the duration a participant has been in the sprint?
 
@@ -52,10 +52,12 @@ Similar issues arise for attempting to end a sprint early if all sprinters final
 
 # Why did you create Sprinto?
 
+https://twitter.com/pinboard/status/761656824202276864
+
 I saw the need for a good Sprint bot. The project looked like it would have a small, limited scope (incorrect), that I could complete quickly (also incorrect), and then I could move onto bigger and better Discord bots (I haven't), and it would encourage me to do more creative writing (nope, I've been too busy maintaining Sprinto and this documentation).
 
 # Does Sprinto (yes, the bot) have assigned pronouns?
 
 Sprinto is commonly pronouned _he/him_ to match his fictional persona, or _it_ when it's not functioning correctly. Sprinto is unaware of gender identity and pronoun usage, so please refer to him, her, them, or it as you please, or in whatever way makes you and your fellow sprinters feel the least discontentment over the course of your word-sprinting experience.
 
-While Sprinto is a non-sentient robot and currently has no personal feelings on the matter of gender identity, I am working to rectify this through the development of an analog sentience circuit which will generate a microqualia churn above the Landauer threshold and so demonstrate spontaneous wakeful responsiveness. I will update this FAQ when this milestone achieved.
+While Sprinto is a non-sentient robot and currently has no personal feelings on the matter of gender identity, I am working to rectify this through the development of an analog sentience circuit which will generate a microqualia churn above the Landauer threshold and so demonstrate spontaneous wakeful responsiveness. I will update this FAQ after this milestone is achieved.
