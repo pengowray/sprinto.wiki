@@ -1,6 +1,6 @@
 # Sprinto isn't responding to my commands
 
-Discord's slash commands can be terribly inconsistent. There are many possible issues and I've written up a trouble shooting guide here:
+Discord's slash commands can be terribly inconsistent, and it can be hard to know if the problem is a permissions problem, or a discord UI/UX issue, or something else. I've written up a trouble shooting guide here that attempts to cover most of them:
 
 https://www.patreon.com/posts/71439355
 
