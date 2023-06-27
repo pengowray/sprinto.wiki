@@ -16,7 +16,7 @@ Sprinto considers anyone who has a role named `Sprint MC` or `Sprint MCs` (space
 
 Sprinto doesn't create the "Sprint MC" or "Sprint Admin" roles for you, so you'll have to create them the same way as creating any other Discord role. The roles are both optional. There's no requirement to have anyone with either role to run sprints. On a small server you might create the Sprint MC role and give it to everyone just so everyone can easily cancel sprints.
 
-More fine grained control of Sprinto privileges is not available. If you need a more specific role for your server please provide `_feedback` and tell me about your situation.
+More fine grained control of Sprinto privileges is not available. If you need a more specific role for your server please provide `/feedback` and tell me about your situation.
 
 ## Notes about Sprint MC and Sprint Admin commands
 
@@ -30,12 +30,12 @@ More fine grained control of Sprinto privileges is not available. If you need a 
 
 | Command | Description |
 | --- | --- |
-| `_cancel please` | (MC) Forces a running sprint to end, regardless of how many sprinters have joined. |
+| `/admin-force-cancel` or `@sprinto cancel please` | (MC) Forces a running sprint to end, regardless of how many sprinters have joined. |
 | `_sprint lock` | (MC) Begins a sprint which cannot be cancelled except by a Sprint MC. See [[Sprint]] for the other parameters you can add to a `_sprint` |
-| `_sprint please` | (MC) SprintMCs who add "please" to a sprint command can set it to run for longer, or have increased "ready" time before it starts. |
-| `_nudge please` | (MC) Moves the sprint on to the next stage immediately, typically only used for testing or debugging purposes. |
-| `_forgetuser 123456789` | (MC) Stops a user getting pinged at the start of sprints, as if they had typed `_forgetme` themselves. Replace `123456789` with the ID of the Discord user. If you can't see their user id, you might have to turn on "Developer Mode" in Discord settings, then "Copy ID" will appear when you right click the user. You can also use their user name (with no `@`), if they haven't left the server. Use `_forgetallusers` (A) to forget all users. |
-| `_pinguser <user> <number>` | (MC) Turn pings on for a user, like if they typed `_pingme`. Replace `<number>` with the number of sprints. Default is 3. For "never" use 0. For always, use 1000. |
+| `/sprint ... please` | (MC) SprintMCs who add "please" to a sprint command can set it to run for longer, or have slightly increased "ready" time before it starts. |
+| `/admin-force-nudge` or `@sprinto nudge please` | (MC) Moves the sprint on to the next stage immediately, typically only used for testing or debugging purposes. |
+| `/admin-forget-user 123456789` or `@sprinto forgetuser 123456789` | (MC) Stops a user 123456789 getting pinged at the start of sprints, as if they had typed `/forgetme` themselves. Replace `123456789` with the ID of the Discord user. If you can't see their user id, you might have to turn on "Developer Mode" in Discord settings, then "Copy ID" will appear when you right click the user. You can also use their user name (with no `@`), if they haven't left the server. Use `/admin-forget-all-users` or `@sprinto forget_all_users` (A) to forget all users. |
+| `@sprinto pinguser <user> <number>` | (MC) Turn pings on for a user, like if they typed `/pingme`. Replace `<number>` with the number of sprints. Default is 3. For "never" use 0. For always, use 1000. |
 
 ## Sprinting channel whitelist (Sprinto Setup)
 
