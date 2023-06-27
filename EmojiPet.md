@@ -8,14 +8,14 @@ Your emoji pet will keep you company on sprints and stop you from ever coming la
 
 | Command | Description |
 | --- | --- |
-| `_pet info` | Show info about your pet. |
-| `_pet pet` | Pet your pet (will also show if your pet is sleeping) |
-| `_pet wake` | Wake up you pet so they'll run with you in sprints |
-| `_pet sleep` | Hide your pet so they won't run in sprints |
-| `_pet random` | Assigns you a new pet with a random name and emoji |
-| `_pet random name` | Gives your pet a new, random name |
-| `_pet random emoji` | Gives your pet a new, random appearance |
-| `_pet name <name>` | Set your pet's name to `<name>` |
+| `@sprinto pet info` | Show info about your pet. |
+| `@sprinto pet pet` | Pet your pet (will also show if your pet is sleeping) |
+| `@sprinto pet wake` | Wake up you pet so they'll run with you in sprints |
+| `@sprinto pet sleep` | Hide your pet so they won't run in sprints |
+| `@sprinto pet random` | Assigns you a new pet with a random name and emoji |
+| `@sprinto pet random name` | Gives your pet a new, random name |
+| `@sprinto pet random emoji` | Gives your pet a new, random appearance |
+| `@sprinto pet name <name>` | Set your pet's name to `<name>` |
 
 If you want to choose a specific emoji just let me (Pengo Wray) know.
 
