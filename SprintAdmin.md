@@ -41,21 +41,22 @@ More fine grained control of Sprinto privileges is not available. If you need a 
 
 | Command | Description |
 | --- | --- |
-| `_set_sprinting_channel_here` | (A) Whitelist a channel to allow sprints to be run in it. Multiple channels can be selected by typing this in multiple channels. |
-| `_unset_sprinting_channel_here`| (A) Remove a channel from the whitelist. If none are left on the whitelist, sprinting is not restricted to any channel. |
-|`_reset_sprinting_channels` | (A) Clear and stop using a whitelist, not restricting sprints from being run anywhere (resetting to the default state) |
+| `/setup-set-allowed-channel` or `@sprinto set_sprinting_channel_here` | (A) Whitelist a channel to allow sprints to be run in it. Multiple channels can be selected by typing this in multiple channels. |
+| `/setup-unset-allowed-channel ` or `@sprinto unset_sprinting_channel_here`| (A) Remove a channel from the whitelist. If none are left on the whitelist, sprinting is not restricted to any channel. |
+| `/setup-reset-sprinting-channels` or `@sprinto reset_sprinting_channels` | (A) Clear and stop using a whitelist. Allows sprints to be run in all channels (the default). |
 
-Note: Sprinto does not have a concept of secret or hidden channels. Sprinto will attempt to point users to a sprint room even if they don't have permission to see or use it.
+Note: Sprinto does not have a concept of secret or hidden channels. Sprinto will attempt to point Discord users to a sprint room even if the user doesn't have permission to see or use that channel.
 
 ## Always ping a role at sprint start
 
-If members of your Discord server can self assign roles (for example via another bot), then you may have a role named "@Sprinters" and want Sprinto to always mention (ping) those users when a new Sprint starts. You can do that with: `_always_ping_role Sprinters`
+If members of your Discord server can self assign roles (for example via another bot), then you may have a role named "@Sprinters" and want Sprinto to always mention (ping) those users when a new Sprint starts. You can do that with: `/setup-pingroles-set Sprinters` or `@sprinto always_ping_role Sprinters`
 
 | Command | Description |
 | --- | --- |
-| `_always_ping_role <role>` | (A) The `<role>` will always be pinged whenever a new sprint starts. Replace `<role>` with the name or ID of a role. You may wish to use this in combination with `_setAutoPings off` (to stop Sprinto pinging individual users at the start of a sprint) |
-| `_never_ping_role <role>` | (A) Remove `<role>` from the "always ping" list. |
-| `_clear_ping_roles` | (A) Remove all roles from the "always ping" list. |
+| `/setup-pingroles-set <role>` or `@sprinto always_ping_role <role>` | (A) The `<role>` will always be pinged whenever a new sprint starts. Replace `<role>` with the name or ID of a role. You may wish to use this in combination with `_setAutoPings off` (to stop Sprinto pinging individual users at the start of a sprint) |
+| `/setup-pingroles-remove <role>` or `@sprinto never_ping_role <role>` | (A) Remove `<role>` from the "always ping" list. |
+| `/setup-pingroles-clear` or `@sprinto clear_ping_roles` | (A) Remove all roles from the "always ping" list. |
+| `/setup-pingroles-list` | List roles that will always be pinged |
 
 Notes:
 * These settings are per channel: if you want a role pinged in multiple sprint channels then run `_always_ping_role role` in each. Multiple roles and different combinations of roles can be used in each channel.
@@ -73,10 +74,10 @@ Note again, this feature isn't yet widely enabled. Request it on Sprinto Planet.
 
 | Command | Description |
 | --- | --- |
-| `_set_voice_home_here` | (A) Join a voice channel first, then enter `_set_voice_home_here`. This sets Sprinto's voice channel (server-wide setting) |
-| `_reset_voice_home` | (A) Set Sprint's voice channel to the default (i.e. any voice channel with "sprint" in the name) |
-| `_voice_home_on` | (MC) Allow Sprinto to join voice channels on your Discord server (defaults to on) | 
-| `_voice_home_off` | (MC) Stop Sprinto joining voice channels |
+| `@sprinto set_voice_home_here` | (A) Join a voice channel first, then enter `_set_voice_home_here`. This sets Sprinto's voice channel (server-wide setting) |
+| `@sprinto reset_voice_home` | (A) Set Sprint's voice channel to the default (i.e. any voice channel with "sprint" in the name) |
+| `@sprinto voice_home_on` | (MC) Allow Sprinto to join voice channels on your Discord server (defaults to on) | 
+| `@sprinto voice_home_off` | (MC) Stop Sprinto joining voice channels |
 
 ## Channel settings
 
@@ -84,7 +85,7 @@ All settings can be set to `on`, `off` or `default`
 
 | Command | Description |
 | --- | --- |
-| `_settings` | Display values of channel settings. |
+| `/settings` | Display values of channel settings. |
 | `_setShowPatreonRequests off` / `on` | (A) Show / don't show requests to join Sprinto's Patreon (or to buy Sprinto merch) at the end of sprints. You can also use `_patreon` and `_merch` for links. |
 | `_setShowQuotes off` / `on` | (A) Hide or show quotes at the end of sprints. Quotes are meant to be thought provoking and inspiring. If you find ones that are instead overly prescriptive (about grammar or what a "real" writer is), or otherwise problematic, please report them by leaving `_feedback` with the quote, or mention it on the support Discord. |
 | `_setShowPS off` / `on` | (A) Show or hide all post-sprint text. Turning this off will hide quotes, updates, combined word counts, `_forgetme` help, and everything else which would otherwise be shown after the scoreboard. |
