@@ -31,7 +31,7 @@ More fine grained control of Sprinto privileges is not available. If you need a 
 | Command | Description |
 | --- | --- |
 | `/admin-force-cancel` or `@sprinto cancel please` | (MC) Forces a running sprint to end, regardless of how many sprinters have joined. |
-| `_sprint lock` | (MC) Begins a sprint which cannot be cancelled except by a Sprint MC. See [[Sprint]] for the other parameters you can add to a `_sprint` |
+| `/sprint ... lock` | (MC) Begins a sprint which cannot be cancelled except by a Sprint MC. See [[Sprint]] for the other parameters you can add to a `/sprint` |
 | `/sprint ... please` | (MC) SprintMCs who add "please" to a sprint command can set it to run for longer, or have slightly increased "ready" time before it starts. |
 | `/admin-force-nudge` or `@sprinto nudge please` | (MC) Moves the sprint on to the next stage immediately, typically only used for testing or debugging purposes. |
 | `/admin-forget-user 123456789` or `@sprinto forgetuser 123456789` | (MC) Stops a user 123456789 getting pinged at the start of sprints, as if they had typed `/forgetme` themselves. Replace `123456789` with the ID of the Discord user. If you can't see their user id, you might have to turn on "Developer Mode" in Discord settings, then "Copy ID" will appear when you right click the user. You can also use their user name (with no `@`), if they haven't left the server. Use `/admin-forget-all-users` or `@sprinto forget_all_users` (A) to forget all users. |
@@ -59,16 +59,16 @@ If members of your Discord server can self assign roles (for example via another
 | `/setup-pingroles-list` | List roles that will always be pinged |
 
 Notes:
-* These settings are per channel: if you want a role pinged in multiple sprint channels then run `_always_ping_role role` in each. Multiple roles and different combinations of roles can be used in each channel.
+* These settings are per channel: if you want a role pinged in multiple sprint channels then use `/setup-pingroles-set <role>` in each. Multiple roles and different combinations of roles can be used in each channel.
 * These commands are only for mentions (pings) at the start of sprints. These commands will not cause Sprinto to assign anyone to the roles.
-* Sprinto will still track recent sprinters and ping them (as well as the roles you choose). If sprinters want to always be pinged they can also use `_always` to be specifically pinged at the start of sprints.
-* Use `_sprint noping` to start a sprint without pinging any roles or user.
+* Sprinto will still track recent sprinters and ping them (as well as the roles you choose). If sprinters want to always be pinged they can also use `/pings-always` to be specifically pinged at the start of sprints.
+* Add `noping` to a sprint command, e.g. `/sprint for 30 noping` to start a sprint without pinging any roles or user.
 
 # Voice
 
 Sprinto Voice is currently in beta. These commands may not be available on your server unless you've requested it. 
 
-Sprinto will automatically join the first voice channel it finds with "sprint" in the name (e.g. "🔊 Sprinting talk"). You can set it manually with `_set_voice_home_here`, or disable Sprinto using voice with `_voice_home_off`. If Sprinto's previous voice channel is removed you may have to use `_reset_voice_home` to find another one.
+Sprinto will automatically join the first voice channel it finds with "sprint" in the name (e.g. "🔊 Sprinting talk"). You can set it manually with `@sprinto set_voice_home_here`, or disable Sprinto using voice with `@sprinto voice_home_off`. If Sprinto's previous voice channel is removed you may have to use `@sprinto reset_voice_home` to have Sprinto find another one.
 
 Note again, this feature isn't yet widely enabled. Request it on Sprinto Planet.
 
