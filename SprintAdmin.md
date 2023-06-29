@@ -64,21 +64,6 @@ Notes:
 * Sprinto will still track recent sprinters and ping them (as well as the roles you choose). If sprinters want to always be pinged they can also use `/pings-always` to be specifically pinged at the start of sprints.
 * Add `noping` to a sprint command, e.g. `/sprint for 30 noping` to start a sprint without pinging any roles or user.
 
-# Voice
-
-Sprinto Voice is currently in beta. These commands may not be available on your server unless you've requested it. 
-
-Sprinto will automatically join the first voice channel it finds with "sprint" in the name (e.g. "🔊 Sprinting talk"). You can set it manually with `@sprinto set_voice_home_here`, or disable Sprinto using voice with `@sprinto voice_home_off`. If Sprinto's previous voice channel is removed you may have to use `@sprinto reset_voice_home` to have Sprinto find another one.
-
-Note again, this feature isn't yet widely enabled. Request it on Sprinto Planet.
-
-| Command | Description |
-| --- | --- |
-| `@sprinto set_voice_home_here` | (A) Join a voice channel first, then enter `_set_voice_home_here`. This sets Sprinto's voice channel (server-wide setting) |
-| `@sprinto reset_voice_home` | (A) Set Sprint's voice channel to the default (i.e. any voice channel with "sprint" in the name) |
-| `@sprinto voice_home_on` | (MC) Allow Sprinto to join voice channels on your Discord server (defaults to on) | 
-| `@sprinto voice_home_off` | (MC) Stop Sprinto joining voice channels |
-
 ## Channel settings
 
 All settings can be set to `on`, `off` or `default`
@@ -95,3 +80,4 @@ All settings can be set to `on`, `off` or `default`
 ## See also
 * [[Setup]] (setting up Sprinto)
 * [[ActiveSprinter]] (another role used by Sprinto)
+# [[Voice]] 
