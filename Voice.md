@@ -12,7 +12,7 @@ Note again, this feature isn't enabled unless your server has been added to a li
 
 # Commands
 
-Note: No setup is required other than creating a voice channel on Discord with a name starting "sprint" (For example: `🔊 Sprinto-chat`). However if you'd like to choose a different voice channel, see commands below.
+No setup is required other than creating a voice channel on Discord with a name starting "sprint" (For example: `🔊 Sprinto-chat`). However if you'd like to choose a different voice channel, see commands below.
 
 | Command | Description |
 | --- | --- |
