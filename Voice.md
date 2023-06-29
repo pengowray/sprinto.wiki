@@ -8,11 +8,11 @@ Because of possible reliability issues Sprinto Voice is in perpetual beta. These
 
 Sprinto will automatically join the first voice channel it finds with "sprint" in the name (e.g. "🔊 Sprinting talk"). You can set it manually with `@sprinto set_voice_home_here`, or disable Sprinto using voice with `@sprinto voice_home_off`. If Sprinto's previous voice channel is removed you may have to use `@sprinto reset_voice_home` to have Sprinto find another one.
 
-Note again, this feature isn't enabled unless your server has been added to a list of enabled servers.
-
 # Commands
 
-No setup is required other than creating a voice channel on Discord with a name starting "sprint" (For example: `🔊 Sprinto-chat`). However if you'd like to choose a different voice channel, see commands below.
+The only setup required is creating a Discord voice channel with a name starting "sprint", for example: `🔊 Sprinto-chat`. However if you'd like to choose a different voice channel or turn voice off, you can use the commands below.
+
+Note again, this feature isn't enabled unless your server has been added to a list of enabled servers. Request beta voice access on the Sprinto Planet discord.
 
 | Command | Description |
 | --- | --- |
