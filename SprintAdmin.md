@@ -80,4 +80,4 @@ All settings can be set to `on`, `off` or `default`
 ## See also
 * [[Setup]] (setting up Sprinto)
 * [[ActiveSprinter]] (another role used by Sprinto)
-# [[Voice]] 
+* [[Voice]] 
