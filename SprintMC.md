@@ -1,1 +1,3 @@
-_See [[SprintAdmin]] for info on the Sprint MC role._
+Sprinto documentation has moved to:
+
+# [sprintobot.com](https://sprintobot.com/)
